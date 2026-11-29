@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-29",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+      "published": "2026-11-28T12:00:00.000Z",
+      "original_title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "headline": "UN sea tribunal rejects Argentina's bid to stop Falklands oil drilling",
+      "headline_ko": "유엔 해양법재판소, 포클랜드 석유 시추 중단 요청한 아르헨티나 청구 기각",
+      "summary_en": "The International Tribunal for the Law of the Sea rejected Argentina's request to halt the Sea Lion oil project near the Falkland Islands (Malvinas), ruling 18 to three that the case could not be separated from the sovereignty dispute. Work can continue, though the tribunal recorded UK assurances that drilling will not begin before March 2027.",
+      "summary_ko": "국제해양법재판소는 포클랜드 제도(말비나스) 인근 '시라이언' 석유 프로젝트를 중단해 달라는 아르헨티나의 요청을 18대 3으로 기각하며, 이 사건이 영유권 분쟁과 분리될 수 없다고 판단했다. 작업은 계속될 수 있지만, 재판소는 2027년 3월 이전에는 시추를 시작하지 않겠다는 영국의 약속을 공식 기록했다.",
+      "background_ko": "포클랜드 제도는 남대서양에 있는 섬들로, 영국이 다스리고 있지만 아르헨티나도 자기 땅(말비나스)이라고 주장해 왔어요. 1982년에는 이 섬을 두고 두 나라가 실제로 전쟁까지 벌였어요. 국제해양법재판소는 유엔해양법협약에 따라 바다 관련 분쟁을 다루는 독일 함부르크의 재판 기관이에요.",
+      "vocab": [
+        {
+          "en": "halt",
+          "ko": "중단시키다"
+        },
+        {
+          "en": "sovereignty dispute",
+          "ko": "영유권 분쟁"
+        },
+        {
+          "en": "assurances",
+          "ko": "보장, 약속"
+        },
+        {
+          "en": "could not be separated from",
+          "ko": "~와 분리될 수 없었다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "tribunal",
+          "ko": "재판소"
+        },
+        {
+          "en": "bid",
+          "ko": "시도, 요청"
+        },
+        {
+          "en": "drilling",
+          "ko": "시추"
+        },
+        {
+          "en": "rejected",
+          "ko": "기각했다"
+        },
+        {
+          "en": "request",
+          "ko": "요청"
+        },
+        {
+          "en": "halt",
+          "ko": "중단시키다"
+        },
+        {
+          "en": "ruling",
+          "ko": "판결하며"
+        },
+        {
+          "en": "separated",
+          "ko": "분리된"
+        },
+        {
+          "en": "sovereignty",
+          "ko": "주권, 영유권"
+        },
+        {
+          "en": "dispute",
+          "ko": "분쟁"
+        },
+        {
+          "en": "recorded",
+          "ko": "기록했다"
+        },
+        {
+          "en": "assurances",
+          "ko": "보장, 약속"
+        },
+        {
+          "en": "Law of the Sea",
+          "ko": "해양법"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "published": "2026-11-29T03:03:48.000Z",
+      "original_title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "headline": "Zelenskyy rejects US-mediated deal that makes Ukraine pay for war",
+      "headline_ko": "젤렌스키, 우크라이나에 전쟁 대가 떠넘기는 미국 중재안 거부",
+      "summary_en": "Ukrainian President Volodymyr Zelenskyy told Al Jazeera that Kyiv is ready for a ceasefire along current front lines to allow peace talks. However, he said he will not accept a US-mediated deal that makes Ukraine pay for Russia's war.",
+      "summary_ko": "볼로디미르 젤렌스키 우크라이나 대통령은 알자지라에 우크라이나가 평화 협상을 위해 현재 전선을 따라 휴전할 준비가 되어 있다고 말했다. 그러나 우크라이나가 러시아의 전쟁 대가를 치르게 하는 미국 중재 합의는 받아들이지 않겠다고 밝혔다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 그 뒤로 전쟁이 계속되고 있어요. 미국 트럼프 대통령은 전쟁을 끝내겠다며 양측 사이에서 협상을 중재하려 해 왔어요. 가장 큰 쟁점 중 하나는 러시아가 점령한 우크라이나 땅을 어떻게 할지예요.",
+      "vocab": [
+        {
+          "en": "ceasefire",
+          "ko": "휴전"
+        },
+        {
+          "en": "front lines",
+          "ko": "전선"
+        },
+        {
+          "en": "US-mediated",
+          "ko": "미국이 중재한"
+        },
+        {
+          "en": "peace talks",
+          "ko": "평화 협상"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "rejects",
+          "ko": "거부하다"
+        },
+        {
+          "en": "US-mediated",
+          "ko": "미국이 중재한"
+        },
+        {
+          "en": "deal",
+          "ko": "합의, 협상안"
+        },
+        {
+          "en": "Kyiv",
+          "ko": "키이우(우크라이나 정부)"
+        },
+        {
+          "en": "ceasefire",
+          "ko": "휴전"
+        },
+        {
+          "en": "along",
+          "ko": "~을 따라"
+        },
+        {
+          "en": "current",
+          "ko": "현재의"
+        },
+        {
+          "en": "front lines",
+          "ko": "전선"
+        },
+        {
+          "en": "allow",
+          "ko": "가능하게 하다"
+        },
+        {
+          "en": "peace talks",
+          "ko": "평화 협상"
+        },
+        {
+          "en": "accept",
+          "ko": "받아들이다"
+        },
+        {
+          "en": "pay for",
+          "ko": "~의 대가를 치르다"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2836 (2026)"
+}
