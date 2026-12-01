@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-02",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/kim-jong-un-arrives-in-china-for-state-visit?traffic_source=rss",
+      "published": "2026-12-01T12:54:20.000Z",
+      "original_title": "Kim Jong Un arrives in China for state visit",
+      "headline": "Kim Jong Un arrives in Beijing for China state visit",
+      "headline_ko": "김정은, 중국 국빈 방문 위해 베이징 도착",
+      "summary_en": "North Korean leader Kim Jong Un is in Beijing on an official state visit to China, the first such visit since 1982. The two countries are key trading partners.",
+      "summary_ko": "북한 지도자 김정은이 중국을 공식 국빈 방문하기 위해 베이징에 머물고 있습니다. 이는 1982년 이후 첫 공식 국빈 방문입니다. 두 나라는 주요 무역 상대국입니다.",
+      "background_ko": "중국은 북한의 가장 가까운 동맹국이자 최대 교역 상대예요. 김정은은 2011년부터 북한을 이끌고 있고, 북한은 핵 개발 때문에 국제 제재를 받고 있어서 중국과의 관계가 특히 중요해요.",
+      "vocab": [
+        {
+          "en": "state visit",
+          "ko": "국빈 방문"
+        },
+        {
+          "en": "official",
+          "ko": "공식적인"
+        },
+        {
+          "en": "key trading partners",
+          "ko": "주요 무역 상대국"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "arrives in",
+          "ko": "~에 도착하다"
+        },
+        {
+          "en": "state visit",
+          "ko": "국빈 방문"
+        },
+        {
+          "en": "North Korean leader",
+          "ko": "북한 지도자"
+        },
+        {
+          "en": "official",
+          "ko": "공식적인"
+        },
+        {
+          "en": "the first such visit",
+          "ko": "그런 방문으로는 처음"
+        },
+        {
+          "en": "since 1982",
+          "ko": "1982년 이후"
+        },
+        {
+          "en": "key",
+          "ko": "핵심적인, 주요한"
+        },
+        {
+          "en": "trading partners",
+          "ko": "무역 상대국"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "published": "2026-11-30T12:00:00.000Z",
+      "original_title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "headline": "Nuclear weapons ban treaty holds first review as UN warns of risks",
+      "headline_ko": "핵무기 금지 조약 첫 검토회의 개최, 유엔은 위험 증가 경고",
+      "summary_en": "The first review conference of the Treaty on the Prohibition of Nuclear Weapons opened at UN Headquarters in New York. UN chief António Guterres warned nuclear risks are rising and urged all countries to ratify it. Speakers noted over 12,000 warheads remain and US-Russia arms control limits have expired.",
+      "summary_ko": "핵무기금지조약의 첫 검토회의가 뉴욕 유엔 본부에서 개막했습니다. 안토니우 구테흐스 유엔 사무총장은 핵 위험이 커지고 있다고 경고하며 모든 국가에 조약 비준을 촉구했습니다. 연설자들은 1만 2천 개가 넘는 핵탄두가 남아 있고 미국과 러시아 간 군비 통제 제한이 만료되었다고 지적했습니다.",
+      "background_ko": "핵무기금지조약(TPNW)은 핵무기 개발, 보유, 사용 등을 전면 금지하는 국제 조약으로 2021년에 발효됐어요. 하지만 미국, 러시아, 중국 같은 핵보유국들은 가입하지 않아서 실제 효과에 한계가 있다는 지적이 많아요. 그래도 핵무기를 국제법상 불법으로 규정했다는 점에서 상징적 의미가 커요.",
+      "vocab": [
+        {
+          "en": "review conference",
+          "ko": "검토 회의"
+        },
+        {
+          "en": "ratify",
+          "ko": "비준하다"
+        },
+        {
+          "en": "arms control",
+          "ko": "군비 통제"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ban treaty",
+          "ko": "금지 조약"
+        },
+        {
+          "en": "review",
+          "ko": "검토 (회의)"
+        },
+        {
+          "en": "warns of",
+          "ko": "~을 경고하다"
+        },
+        {
+          "en": "review conference",
+          "ko": "검토 회의"
+        },
+        {
+          "en": "Prohibition",
+          "ko": "금지"
+        },
+        {
+          "en": "UN Headquarters",
+          "ko": "유엔 본부"
+        },
+        {
+          "en": "UN chief",
+          "ko": "유엔 사무총장"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "ratify",
+          "ko": "비준하다"
+        },
+        {
+          "en": "Speakers",
+          "ko": "연설자들"
+        },
+        {
+          "en": "noted",
+          "ko": "언급했다"
+        },
+        {
+          "en": "warheads",
+          "ko": "탄두"
+        },
+        {
+          "en": "arms control",
+          "ko": "군비 통제"
+        },
+        {
+          "en": "limits",
+          "ko": "제한"
+        },
+        {
+          "en": "have expired",
+          "ko": "만료되었다"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2836 (2026)"
+}
