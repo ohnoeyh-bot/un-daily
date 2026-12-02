@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-03",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+      "published": "2026-12-02T12:00:00.000Z",
+      "original_title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+      "headline": "Guterres warns famine signs are 'flashing red' in three African countries",
+      "headline_ko": "구테흐스, 아프리카 3개국에 기근 '적신호' 경고",
+      "summary_en": "UN Secretary-General António Guterres said famine warning signs are 'flashing red' in Somalia, South Sudan and Sudan. Conflict, climate shocks and soaring food prices are worsening hunger, while humanitarian plans face a $2.8 billion funding gap. He urged donors to act early, saying 'every delay is deadly'.",
+      "summary_ko": "안토니우 구테흐스 유엔 사무총장은 소말리아, 남수단, 수단에서 기근 경고 신호가 '적신호'를 보이고 있다고 말했다. 분쟁과 기후 충격, 치솟는 식량 가격이 굶주림을 악화시키고 있으며, 인도주의 계획은 28억 달러의 자금 부족에 직면해 있다. 그는 '모든 지연은 치명적'이라며 공여국들에 조기 행동을 촉구했다.",
+      "background_ko": "'아프리카의 뿔'은 소말리아, 에티오피아 등이 있는 아프리카 동북부 지역으로, 가뭄과 내전이 자주 겹쳐 식량 위기가 반복돼 왔어요. 수단은 2023년부터 군부 세력 간 내전이 이어지고 있고, 남수단과 소말리아도 오랜 분쟁을 겪고 있어요. 유엔은 기근이 공식 선언되기 전에 미리 돈과 식량을 보내는 것이 생명을 구하는 데 가장 효과적이라고 강조해 왔어요.",
+      "vocab": [
+        {
+          "en": "warning signs",
+          "ko": "경고 신호"
+        },
+        {
+          "en": "soaring",
+          "ko": "치솟는"
+        },
+        {
+          "en": "funding gap",
+          "ko": "자금 부족분"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "famine",
+          "ko": "기근"
+        },
+        {
+          "en": "flashing red",
+          "ko": "적신호가 켜진"
+        },
+        {
+          "en": "Secretary-General",
+          "ko": "사무총장"
+        },
+        {
+          "en": "warning signs",
+          "ko": "경고 신호"
+        },
+        {
+          "en": "conflict",
+          "ko": "분쟁"
+        },
+        {
+          "en": "climate shocks",
+          "ko": "기후 충격"
+        },
+        {
+          "en": "soaring",
+          "ko": "치솟는"
+        },
+        {
+          "en": "worsening",
+          "ko": "악화시키는"
+        },
+        {
+          "en": "humanitarian",
+          "ko": "인도주의적"
+        },
+        {
+          "en": "funding gap",
+          "ko": "자금 부족분"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "donors",
+          "ko": "공여국, 기부자"
+        },
+        {
+          "en": "deadly",
+          "ko": "치명적인"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+      "published": "2026-12-02T20:37:33.000Z",
+      "original_title": "Rubio: Russia-Ukraine war could spread across the globe",
+      "headline": "Rubio warns Russia's war in Ukraine could spread to NATO",
+      "headline_ko": "루비오, 러시아의 우크라이나 전쟁이 나토로 번질 수 있다고 경고",
+      "summary_en": "US Secretary of State Marco Rubio warned that Russia's war in Ukraine risks 'metastasising' into NATO territory as foreign ministers met in Brussels. However, NATO allies remain divided on how far to go in countering Moscow, given the risk of direct confrontation with Russia.",
+      "summary_ko": "마코 루비오 미 국무장관은 브뤼셀에서 외무장관 회의가 열린 가운데 러시아의 우크라이나 전쟁이 나토 영토로 '전이'될 위험이 있다고 경고했다. 그러나 나토 동맹국들은 러시아와의 직접 충돌 위험 때문에 모스크바에 어디까지 대응할지를 두고 여전히 의견이 갈려 있다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 전쟁은 지금까지 이어지고 있어요. 나토(NATO)는 미국과 유럽 국가들이 만든 군사 동맹으로, 한 회원국이 공격받으면 모두가 함께 방어한다는 원칙이 있어요. 그래서 전쟁이 나토 회원국 영토로 번지면 훨씬 큰 전쟁이 될 수 있다는 걱정이 커요.",
+      "vocab": [
+        {
+          "en": "metastasising",
+          "ko": "(암처럼) 퍼져 나가는, 전이되는"
+        },
+        {
+          "en": "remain divided",
+          "ko": "여전히 의견이 갈리다"
+        },
+        {
+          "en": "countering",
+          "ko": "대응하는, 맞서는"
+        },
+        {
+          "en": "direct confrontation",
+          "ko": "직접 충돌"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Secretary of State",
+          "ko": "국무장관"
+        },
+        {
+          "en": "warns",
+          "ko": "경고하다"
+        },
+        {
+          "en": "spread",
+          "ko": "번지다"
+        },
+        {
+          "en": "risks",
+          "ko": "~할 위험이 있다"
+        },
+        {
+          "en": "metastasising",
+          "ko": "전이되는, 퍼져 나가는"
+        },
+        {
+          "en": "territory",
+          "ko": "영토"
+        },
+        {
+          "en": "foreign ministers",
+          "ko": "외무장관들"
+        },
+        {
+          "en": "allies",
+          "ko": "동맹국"
+        },
+        {
+          "en": "remain divided",
+          "ko": "여전히 의견이 갈리다"
+        },
+        {
+          "en": "countering",
+          "ko": "대응하는"
+        },
+        {
+          "en": "Moscow",
+          "ko": "모스크바(러시아 정부)"
+        },
+        {
+          "en": "direct confrontation",
+          "ko": "직접 충돌"
+        }
+      ]
+    }
+  ],
+  "resolution": "A/RES/81/15"
+}
