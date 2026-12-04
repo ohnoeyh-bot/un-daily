@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-04",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+      "published": "2026-12-03T12:00:00.000Z",
+      "original_title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+      "headline": "UN Security Council debates how to protect seafarers in conflict zones",
+      "headline_ko": "유엔 안보리, 분쟁 지역 선원 보호 방안 논의",
+      "summary_en": "Attacks on commercial ships from the Strait of Hormuz to the Red Sea and Black Sea have killed and injured seafarers and left thousands stranded. At a high-level open debate chaired by Liberia, the Security Council is examining how to better protect civilian seafarers endangered by maritime conflict.",
+      "summary_ko": "호르무즈 해협에서 홍해, 흑해에 이르기까지 상선에 대한 공격으로 선원들이 죽거나 다쳤고, 수천 명이 발이 묶였습니다. 라이베리아가 의장을 맡은 고위급 공개 토론에서 안전보장이사회는 해상 분쟁으로 위험에 처한 민간 선원들을 더 잘 보호하는 방안을 검토하고 있습니다.",
+      "background_ko": "유엔 안전보장이사회(안보리)는 국제 평화와 안전을 책임지는 유엔의 핵심 기구로, 회원국이 돌아가며 의장국을 맡아요. 호르무즈 해협과 홍해는 세계 석유와 상품이 많이 지나가는 중요한 바닷길이라, 이곳이 막히면 전 세계 물가와 공급에 영향을 줘요.",
+      "vocab": [
+        {
+          "en": "stranded",
+          "ko": "발이 묶인, 오도 가도 못하는"
+        },
+        {
+          "en": "open debate",
+          "ko": "공개 토론"
+        },
+        {
+          "en": "endangered by",
+          "ko": "~로 위험에 처한"
+        },
+        {
+          "en": "maritime conflict",
+          "ko": "해상 분쟁"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "seafarers",
+          "ko": "선원들"
+        },
+        {
+          "en": "conflict zones",
+          "ko": "분쟁 지역"
+        },
+        {
+          "en": "commercial ships",
+          "ko": "상선"
+        },
+        {
+          "en": "Strait of Hormuz",
+          "ko": "호르무즈 해협"
+        },
+        {
+          "en": "stranded",
+          "ko": "발이 묶인"
+        },
+        {
+          "en": "high-level",
+          "ko": "고위급의"
+        },
+        {
+          "en": "open debate",
+          "ko": "공개 토론"
+        },
+        {
+          "en": "chaired by",
+          "ko": "~가 의장을 맡은"
+        },
+        {
+          "en": "examining",
+          "ko": "검토하는"
+        },
+        {
+          "en": "civilian",
+          "ko": "민간의"
+        },
+        {
+          "en": "endangered",
+          "ko": "위험에 처한"
+        },
+        {
+          "en": "maritime",
+          "ko": "해상의"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+      "published": "2026-12-03T12:00:00.000Z",
+      "original_title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+      "headline": "UN warns strongest El Niño on record is already causing harm",
+      "headline_ko": "유엔, 관측 사상 최강 엘니뇨가 이미 피해를 주고 있다고 경고",
+      "summary_en": "The World Meteorological Organization says the current El Niño is the strongest on record, with Pacific sea temperatures forecast at 3.7℃ above normal. It is expected to peak in December or January, bringing floods, droughts and heat. Officials say early warnings have given countries time to prepare and reduce losses.",
+      "summary_ko": "세계기상기구는 현재 엘니뇨가 관측 사상 가장 강력하며, 태평양 해수면 온도가 평년보다 3.7도 높을 것으로 예상된다고 밝혔습니다. 엘니뇨는 12월이나 1월에 정점에 이르러 홍수, 가뭄, 폭염을 일으킬 것으로 보입니다. 관계자들은 조기 경보 덕분에 각국이 대비하고 피해를 줄일 시간을 얻었다고 말했습니다.",
+      "background_ko": "엘니뇨는 열대 태평양 바닷물이 평소보다 따뜻해지는 자연 현상으로, 몇 년마다 찾아와 전 세계 날씨를 바꿔 놓아요. 세계기상기구(WMO)는 날씨와 기후를 다루는 유엔 전문기구예요. 지구온난화로 이미 더워진 상태에서 강한 엘니뇨가 오면 기온 기록이 깨지기 쉬워요.",
+      "vocab": [
+        {
+          "en": "on record",
+          "ko": "기록상, 관측 사상"
+        },
+        {
+          "en": "peak",
+          "ko": "정점에 이르다"
+        },
+        {
+          "en": "early warnings",
+          "ko": "조기 경보"
+        },
+        {
+          "en": "reduce losses",
+          "ko": "피해를 줄이다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "El Niño",
+          "ko": "엘니뇨"
+        },
+        {
+          "en": "on record",
+          "ko": "관측 사상"
+        },
+        {
+          "en": "causing harm",
+          "ko": "피해를 주는"
+        },
+        {
+          "en": "World Meteorological Organization",
+          "ko": "세계기상기구"
+        },
+        {
+          "en": "sea temperatures",
+          "ko": "해수 온도"
+        },
+        {
+          "en": "forecast",
+          "ko": "예측된"
+        },
+        {
+          "en": "above normal",
+          "ko": "평년보다 높은"
+        },
+        {
+          "en": "peak",
+          "ko": "정점에 이르다"
+        },
+        {
+          "en": "floods",
+          "ko": "홍수"
+        },
+        {
+          "en": "droughts",
+          "ko": "가뭄"
+        },
+        {
+          "en": "Officials",
+          "ko": "관계자들"
+        },
+        {
+          "en": "early warnings",
+          "ko": "조기 경보"
+        },
+        {
+          "en": "losses",
+          "ko": "피해, 손실"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
