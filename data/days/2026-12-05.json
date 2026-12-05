@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "published": "2026-12-04T12:00:00.000Z",
+      "original_title": "Gaza: Suspected meningitis cases quadruple",
+      "headline": "Suspected meningitis cases in Gaza rise fourfold, WHO warns",
+      "headline_ko": "WHO \"가자지구 수막염 의심 사례 4배 증가\" 경고",
+      "summary_en": "The WHO says more than 570 suspected meningitis cases have been reported in Gaza since mid-October, four times more than last year, with babies making up 70 per cent. Three people have died. Shortages of lab equipment, fuel and funding are hampering diagnosis and threatening to shut down 40 hospitals.",
+      "summary_ko": "세계보건기구(WHO)는 10월 중순 이후 가자지구에서 수막염 의심 사례가 570건 넘게 보고됐으며, 이는 작년보다 4배 많고 그중 70%가 아기라고 밝혔다. 3명이 사망했다. 실험실 장비, 연료, 자금 부족으로 진단이 어려워지고 있으며 병원 40곳이 운영 중단 위기에 처해 있다.",
+      "background_ko": "가자지구는 이스라엘과 이집트 사이에 있는 좁은 팔레스타인 땅으로, 2023년 10월부터 이스라엘과 하마스 사이의 전쟁으로 큰 피해를 입었어요. 수막염은 뇌와 척수를 감싸는 막에 염증이 생기는 병으로, 빨리 치료하지 않으면 목숨을 잃을 수 있어요. 세균성인지 바이러스성인지에 따라 치료법이 달라서 검사가 꼭 필요해요.",
+      "vocab": [
+        {
+          "en": "suspected",
+          "ko": "의심되는"
+        },
+        {
+          "en": "make up",
+          "ko": "차지하다, 구성하다"
+        },
+        {
+          "en": "hamper",
+          "ko": "방해하다"
+        },
+        {
+          "en": "shortage",
+          "ko": "부족"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "suspected",
+          "ko": "의심되는"
+        },
+        {
+          "en": "meningitis",
+          "ko": "수막염"
+        },
+        {
+          "en": "rise fourfold",
+          "ko": "4배로 늘다"
+        },
+        {
+          "en": "warns",
+          "ko": "경고하다"
+        },
+        {
+          "en": "reported",
+          "ko": "보고된"
+        },
+        {
+          "en": "mid-October",
+          "ko": "10월 중순"
+        },
+        {
+          "en": "making up",
+          "ko": "차지하는"
+        },
+        {
+          "en": "per cent",
+          "ko": "퍼센트"
+        },
+        {
+          "en": "Shortages",
+          "ko": "부족"
+        },
+        {
+          "en": "lab equipment",
+          "ko": "실험실 장비"
+        },
+        {
+          "en": "funding",
+          "ko": "자금"
+        },
+        {
+          "en": "hampering",
+          "ko": "방해하는"
+        },
+        {
+          "en": "diagnosis",
+          "ko": "진단"
+        },
+        {
+          "en": "threatening",
+          "ko": "위협하는"
+        },
+        {
+          "en": "shut down",
+          "ko": "문을 닫다"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "published": "2026-12-05T02:27:54.000Z",
+      "original_title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "headline": "Ex-UN investigator tells ICC he doubted Duterte's death squad denials",
+      "headline_ko": "전 유엔 조사관, ICC에서 두테르테의 '암살단' 부인 믿지 않았다고 증언",
+      "summary_en": "A former UN investigator told the International Criminal Court he did not believe Rodrigo Duterte's denials about a death squad terrorising Davao while he was mayor. The former Philippine president is accused of presiding over a campaign of killings during his so-called war on drugs.",
+      "summary_ko": "전직 유엔 조사관이 국제형사재판소(ICC)에서 로드리고 두테르테가 다바오 시장 시절 도시를 공포에 떨게 한 암살단에 대해 부인한 것을 믿지 않았다고 증언했다. 필리핀 전 대통령인 두테르테는 이른바 '마약과의 전쟁' 동안 살해 작전을 총괄한 혐의를 받고 있다.",
+      "background_ko": "로드리고 두테르테는 2016~2022년 필리핀 대통령이었고, 그 전에는 오랫동안 다바오시 시장이었어요. 그는 '마약과의 전쟁'을 벌였는데, 이 과정에서 재판 없이 수많은 사람이 죽어 국제적으로 비판을 받았어요. 국제형사재판소(ICC)는 네덜란드 헤이그에 있는 법원으로, 반인도적 범죄 같은 심각한 국제 범죄를 저지른 개인을 재판해요.",
+      "vocab": [
+        {
+          "en": "denial",
+          "ko": "부인, 부정"
+        },
+        {
+          "en": "terrorise",
+          "ko": "공포에 떨게 하다"
+        },
+        {
+          "en": "preside over",
+          "ko": "총괄하다, 주도하다"
+        },
+        {
+          "en": "so-called",
+          "ko": "이른바"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Ex-UN investigator",
+          "ko": "전 유엔 조사관"
+        },
+        {
+          "en": "ICC",
+          "ko": "국제형사재판소"
+        },
+        {
+          "en": "doubted",
+          "ko": "의심했다"
+        },
+        {
+          "en": "death squad",
+          "ko": "암살단"
+        },
+        {
+          "en": "denials",
+          "ko": "부인"
+        },
+        {
+          "en": "International Criminal Court",
+          "ko": "국제형사재판소"
+        },
+        {
+          "en": "terrorising",
+          "ko": "공포에 떨게 하는"
+        },
+        {
+          "en": "mayor",
+          "ko": "시장"
+        },
+        {
+          "en": "is accused of",
+          "ko": "~혐의를 받다"
+        },
+        {
+          "en": "presiding over",
+          "ko": "총괄하는"
+        },
+        {
+          "en": "campaign of killings",
+          "ko": "살해 작전"
+        },
+        {
+          "en": "so-called",
+          "ko": "이른바"
+        },
+        {
+          "en": "war on drugs",
+          "ko": "마약과의 전쟁"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
