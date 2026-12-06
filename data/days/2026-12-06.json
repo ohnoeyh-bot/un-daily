@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "news": [
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15.000Z",
+      "original_title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "headline": "US fighter jet goes down in Strait of Hormuz; pilot rescued",
+      "headline_ko": "미군 전투기 호르무즈 해협에서 추락, 조종사 구조",
+      "summary_en": "A US F-16 went down in the Strait of Hormuz, and its pilot was rescued by a drone boat after ejecting near Oman. Officials are investigating whether friendly fire caused the loss. Iran's military said another US jet hit it by mistake, while attacks on tankers in the area continue.",
+      "summary_ko": "미군 F-16 전투기가 호르무즈 해협에서 추락했으며, 오만 해안 근처에서 비상 탈출한 조종사는 무인 보트에 의해 구조됐다. 당국은 아군 오인 사격이 원인인지 조사하고 있다. 이란군은 다른 미군 전투기가 실수로 이 전투기를 맞혔다고 주장했으며, 이 해역에서는 유조선 공격이 계속되고 있다.",
+      "background_ko": "호르무즈 해협은 페르시아만과 바깥 바다를 잇는 좁은 바닷길로, 전 세계 석유의 상당량이 이곳을 지나가요. 그래서 이곳이 막히거나 위험해지면 세계 유가와 경제가 크게 흔들려요. 미국과 이란은 오랫동안 적대 관계여서 이 해협에서 자주 긴장이 생겨 왔어요.",
+      "vocab": [
+        {
+          "en": "go down",
+          "ko": "(비행기가) 추락하다"
+        },
+        {
+          "en": "friendly fire",
+          "ko": "아군 오인 사격"
+        },
+        {
+          "en": "by mistake",
+          "ko": "실수로"
+        },
+        {
+          "en": "eject",
+          "ko": "비상 탈출하다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "fighter jet",
+          "ko": "전투기"
+        },
+        {
+          "en": "Strait",
+          "ko": "해협"
+        },
+        {
+          "en": "rescued",
+          "ko": "구조된"
+        },
+        {
+          "en": "drone boat",
+          "ko": "무인 보트"
+        },
+        {
+          "en": "ejecting",
+          "ko": "비상 탈출하는"
+        },
+        {
+          "en": "Officials",
+          "ko": "당국자들"
+        },
+        {
+          "en": "investigating",
+          "ko": "조사하는"
+        },
+        {
+          "en": "friendly fire",
+          "ko": "아군 오인 사격"
+        },
+        {
+          "en": "military",
+          "ko": "군대"
+        },
+        {
+          "en": "by mistake",
+          "ko": "실수로"
+        },
+        {
+          "en": "tankers",
+          "ko": "유조선"
+        },
+        {
+          "en": "went down",
+          "ko": "추락했다"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+      "published": "2026-12-06T02:02:16.000Z",
+      "original_title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "headline": "Rebel fighting nears Uvira in eastern DR Congo, forcing families out",
+      "headline_ko": "콩고민주공화국 동부 반군 교전 우비라 근접, 주민들 피란",
+      "summary_en": "Fighting between the Congolese army and the FRN, a rebel movement led by former President Joseph Kabila, is moving closer to the strategic town of Uvira. Many residents are fleeing to the town or to neighbouring Burundi. Uvira was briefly captured by rebels last year, and locals fear it could fall again.",
+      "summary_ko": "콩고군과 조제프 카빌라 전 대통령이 이끄는 반군 단체 FRN 간의 교전이 전략적 요충지인 우비라 쪽으로 다가오고 있다. 많은 주민이 우비라 시내나 이웃 나라 부룬디로 피란하고 있다. 우비라는 지난해 반군에게 잠시 점령된 적이 있어, 주민들은 다시 함락될까 두려워하고 있다.",
+      "background_ko": "콩고민주공화국 동부는 광물 자원이 풍부하지만, 수십 년 동안 여러 무장 단체가 싸워 온 불안한 지역이에요. 특히 M23이라는 반군이 큰 세력을 이루며 고마 같은 주요 도시를 장악하기도 했어요. 이 때문에 수많은 사람들이 집을 잃고 피란민이 되는 심각한 인도주의 위기가 이어지고 있어요.",
+      "vocab": [
+        {
+          "en": "strategic",
+          "ko": "전략적으로 중요한"
+        },
+        {
+          "en": "flee",
+          "ko": "피란하다, 달아나다"
+        },
+        {
+          "en": "neighbouring",
+          "ko": "이웃한"
+        },
+        {
+          "en": "fall",
+          "ko": "함락되다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Rebel",
+          "ko": "반군"
+        },
+        {
+          "en": "nears",
+          "ko": "~에 다가오다"
+        },
+        {
+          "en": "forcing",
+          "ko": "강제로 ~하게 하는"
+        },
+        {
+          "en": "Congolese",
+          "ko": "콩고의"
+        },
+        {
+          "en": "rebel movement",
+          "ko": "반군 단체"
+        },
+        {
+          "en": "former",
+          "ko": "전(前)"
+        },
+        {
+          "en": "strategic",
+          "ko": "전략적 요충의"
+        },
+        {
+          "en": "residents",
+          "ko": "주민들"
+        },
+        {
+          "en": "fleeing",
+          "ko": "피란하는"
+        },
+        {
+          "en": "neighbouring",
+          "ko": "이웃한"
+        },
+        {
+          "en": "briefly",
+          "ko": "잠시"
+        },
+        {
+          "en": "captured",
+          "ko": "점령된"
+        },
+        {
+          "en": "locals",
+          "ko": "현지 주민들"
+        },
+        {
+          "en": "fall",
+          "ko": "함락되다"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
