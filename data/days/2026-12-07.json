@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-07",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "published": "2026-12-06T12:00:00.000Z",
+      "original_title": "Deadly fighting derails Ebola response in DR Congo",
+      "headline": "Violence in eastern DR Congo derails Ebola response, WHO warns",
+      "headline_ko": "WHO \"콩고민주공화국 동부 폭력 사태로 에볼라 대응 차질\" 경고",
+      "summary_en": "Two aid drivers delivering WHO supplies were killed by armed groups in eastern DR Congo, the WHO said. Its chief, Tedros, warned that escalating violence is accelerating Ebola transmission. Fresh clashes have displaced 74,000 people in North Kivu and 40,000 in Ituri, disrupting contact tracing, patient care and safe burials.",
+      "summary_ko": "WHO에 따르면 WHO 물자를 운송하던 구호 차량 운전사 두 명이 콩고민주공화국 동부에서 무장단체에 의해 살해됐다. 테드로스 WHO 사무총장은 격화되는 폭력이 에볼라 확산을 가속하고 있다고 경고했다. 새로운 충돌로 북키부에서 7만 4천 명, 이투리에서 4만 명이 피란하면서 접촉자 추적, 환자 치료, 안전한 장례가 차질을 빚고 있다.",
+      "background_ko": "콩고민주공화국 동부는 수십 년째 여러 무장단체가 싸우고 있어 늘 불안정한 지역이에요. 에볼라는 치사율이 높은 바이러스성 질병으로, 환자와 접촉한 사람을 찾아 격리하는 게 확산을 막는 핵심이에요. 그래서 분쟁이 생기면 의료진이 현장에 가기 어려워 방역이 크게 흔들려요.",
+      "vocab": [
+        {
+          "en": "escalating",
+          "ko": "격화되는, 고조되는"
+        },
+        {
+          "en": "displaced",
+          "ko": "(살던 곳에서) 쫓겨난, 피란한"
+        },
+        {
+          "en": "contact tracing",
+          "ko": "접촉자 추적"
+        },
+        {
+          "en": "disrupting",
+          "ko": "방해하는, 지장을 주는"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "derails",
+          "ko": "탈선시키다, 좌절시키다"
+        },
+        {
+          "en": "aid drivers",
+          "ko": "구호 차량 운전사"
+        },
+        {
+          "en": "supplies",
+          "ko": "물자"
+        },
+        {
+          "en": "armed groups",
+          "ko": "무장단체"
+        },
+        {
+          "en": "escalating",
+          "ko": "격화되는"
+        },
+        {
+          "en": "accelerating",
+          "ko": "가속하는"
+        },
+        {
+          "en": "transmission",
+          "ko": "전파, 감염 확산"
+        },
+        {
+          "en": "Fresh clashes",
+          "ko": "새로운 충돌"
+        },
+        {
+          "en": "displaced",
+          "ko": "피란시켰다"
+        },
+        {
+          "en": "disrupting",
+          "ko": "지장을 주는"
+        },
+        {
+          "en": "contact tracing",
+          "ko": "접촉자 추적"
+        },
+        {
+          "en": "patient care",
+          "ko": "환자 치료"
+        },
+        {
+          "en": "safe burials",
+          "ko": "안전한 장례"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "published": "2026-12-07T06:18:48.000Z",
+      "original_title": "Malaysia sends migrants back to war-torn Myanmar",
+      "headline": "Malaysia begins second round of migrant returns to Myanmar",
+      "headline_ko": "말레이시아, 미얀마로 이주민 2차 송환 시작",
+      "summary_en": "Malaysia has begun a second round of repatriations to war-torn Myanmar. Police convoys escorted buses to a naval base, where migrants will board Myanmar navy vessels. Human rights groups worry the move could endanger their safety.",
+      "summary_ko": "말레이시아가 내전 중인 미얀마로 2차 송환을 시작했다. 경찰 호송대가 버스를 해군 기지까지 호위했으며, 이주민들은 그곳에서 미얀마 해군 함정에 탑승할 예정이다. 인권 단체들은 이번 조치가 이들의 안전을 위협할 수 있다고 우려하고 있다.",
+      "background_ko": "미얀마는 2021년 군부 쿠데타 이후 군부와 저항 세력 사이의 내전이 계속되고 있어요. 그래서 많은 미얀마 사람들이 말레이시아 같은 이웃 나라로 피신해 살고 있어요. 인권 단체들은 위험한 나라로 사람을 돌려보내면 박해를 받을 수 있다며 강제 송환에 반대해 왔어요.",
+      "vocab": [
+        {
+          "en": "repatriations",
+          "ko": "본국 송환"
+        },
+        {
+          "en": "war-torn",
+          "ko": "전쟁으로 피폐해진"
+        },
+        {
+          "en": "escorted",
+          "ko": "호위했다"
+        },
+        {
+          "en": "endanger",
+          "ko": "위험에 빠뜨리다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "migrant returns",
+          "ko": "이주민 송환"
+        },
+        {
+          "en": "round",
+          "ko": "차례, 회차"
+        },
+        {
+          "en": "repatriations",
+          "ko": "본국 송환"
+        },
+        {
+          "en": "war-torn",
+          "ko": "전쟁으로 피폐해진"
+        },
+        {
+          "en": "Police convoys",
+          "ko": "경찰 호송대"
+        },
+        {
+          "en": "escorted",
+          "ko": "호위했다"
+        },
+        {
+          "en": "naval base",
+          "ko": "해군 기지"
+        },
+        {
+          "en": "board",
+          "ko": "탑승하다"
+        },
+        {
+          "en": "navy vessels",
+          "ko": "해군 함정"
+        },
+        {
+          "en": "Human rights groups",
+          "ko": "인권 단체"
+        },
+        {
+          "en": "endanger",
+          "ko": "위험에 빠뜨리다"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
