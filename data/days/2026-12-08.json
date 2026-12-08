@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-08",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+      "published": "2026-12-07T12:00:00.000Z",
+      "original_title": "Humanitarians seek $37 billion for aid operations in 2027",
+      "headline": "UN appeals for $37 billion to help 148 million people",
+      "headline_ko": "유엔, 1억 4,800만 명 지원 위해 370억 달러 모금 호소",
+      "summary_en": "The UN and partners launched a $37 billion appeal to aid 148 million people in 41 countries in 2027. Conflicts, disasters and disease outbreaks are driving up needs. The largest appeal, $4.6 billion, is for the Occupied Palestinian Territory, followed by Sudan, Syria and Ukraine.",
+      "summary_ko": "유엔과 협력 기관들이 2027년 41개국 1억 4,800만 명을 돕기 위해 370억 달러 규모의 모금 호소를 시작했다. 분쟁, 재난, 질병 확산으로 지원 수요가 늘고 있다. 가장 큰 규모인 46억 달러는 팔레스타인 점령지에 배정되었으며, 수단, 시리아, 우크라이나가 그 뒤를 이었다.",
+      "background_ko": "유엔은 매년 말 '글로벌 인도주의 개관(GHO)'을 발표해 다음 해에 전 세계에서 필요한 구호 자금을 각국 정부와 기부자에게 요청해요. 이 일을 조율하는 곳이 유엔 인도주의업무조정국(OCHA)이에요. 하지만 실제로 모이는 돈은 요청액보다 적은 경우가 많아서, 도움을 받지 못하는 사람들이 생기곤 해요.",
+      "vocab": [
+        {
+          "en": "launch an appeal",
+          "ko": "모금 호소를 시작하다"
+        },
+        {
+          "en": "drive up",
+          "ko": "끌어올리다, 증가시키다"
+        },
+        {
+          "en": "disease outbreak",
+          "ko": "질병 발생·확산"
+        },
+        {
+          "en": "followed by",
+          "ko": "그 뒤를 이어"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "appeals",
+          "ko": "호소하다, 요청하다"
+        },
+        {
+          "en": "partners",
+          "ko": "협력 기관"
+        },
+        {
+          "en": "launched",
+          "ko": "시작했다"
+        },
+        {
+          "en": "appeal",
+          "ko": "모금 호소"
+        },
+        {
+          "en": "aid",
+          "ko": "돕다, 원조하다"
+        },
+        {
+          "en": "Conflicts",
+          "ko": "분쟁"
+        },
+        {
+          "en": "disasters",
+          "ko": "재난"
+        },
+        {
+          "en": "disease outbreaks",
+          "ko": "질병 발생"
+        },
+        {
+          "en": "driving up",
+          "ko": "증가시키는"
+        },
+        {
+          "en": "needs",
+          "ko": "(지원) 수요"
+        },
+        {
+          "en": "Occupied Palestinian Territory",
+          "ko": "팔레스타인 점령지"
+        },
+        {
+          "en": "followed by",
+          "ko": "그 뒤를 이어"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+      "published": "2026-12-08T09:43:52.000Z",
+      "original_title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+      "headline": "Ganges water treaty between Bangladesh and India nears expiry",
+      "headline_ko": "방글라데시·인도 간 갠지스강 물 협정 만료 임박",
+      "summary_en": "A 30-year Ganges water-sharing treaty between Bangladesh and India expires on December 12, but formal talks have not begun. Bangladesh is waiting for India to respond, while India prefers the Joint Rivers Commission. Analysts say strained relations, especially over former leader Sheikh Hasina's presence in India, are the main obstacle.",
+      "summary_ko": "방글라데시와 인도 사이의 30년 된 갠지스강 물 분배 협정이 12월 12일 만료되지만, 공식 협상은 아직 시작되지 않았다. 방글라데시는 인도의 응답을 기다리고 있고, 인도는 공동하천위원회를 통한 논의를 선호한다. 전문가들은 특히 셰이크 하시나 전 총리의 인도 체류를 둘러싼 긴장된 관계가 주된 걸림돌이라고 말한다.",
+      "background_ko": "갠지스강은 인도에서 시작해 방글라데시로 흘러가는 큰 강이라서, 상류에 있는 인도가 물을 어떻게 쓰느냐가 하류 방글라데시에 큰 영향을 줘요. 그래서 두 나라는 건기에 물을 나눠 쓰는 협정을 맺어 왔어요. 방글라데시는 1971년 인도의 도움으로 파키스탄에서 독립했기 때문에 두 나라는 오랫동안 가까운 관계였어요.",
+      "vocab": [
+        {
+          "en": "expire",
+          "ko": "만료되다"
+        },
+        {
+          "en": "formal talks",
+          "ko": "공식 협상"
+        },
+        {
+          "en": "strained relations",
+          "ko": "긴장된 관계"
+        },
+        {
+          "en": "obstacle",
+          "ko": "장애물, 걸림돌"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "water treaty",
+          "ko": "물 협정"
+        },
+        {
+          "en": "nears expiry",
+          "ko": "만료가 다가오다"
+        },
+        {
+          "en": "water-sharing",
+          "ko": "물 분배"
+        },
+        {
+          "en": "treaty",
+          "ko": "조약, 협정"
+        },
+        {
+          "en": "expires",
+          "ko": "만료되다"
+        },
+        {
+          "en": "formal talks",
+          "ko": "공식 협상"
+        },
+        {
+          "en": "respond",
+          "ko": "응답하다"
+        },
+        {
+          "en": "prefers",
+          "ko": "선호하다"
+        },
+        {
+          "en": "Joint Rivers Commission",
+          "ko": "공동하천위원회"
+        },
+        {
+          "en": "Analysts",
+          "ko": "분석가, 전문가"
+        },
+        {
+          "en": "strained relations",
+          "ko": "긴장된 관계"
+        },
+        {
+          "en": "presence",
+          "ko": "체류, 존재"
+        },
+        {
+          "en": "main obstacle",
+          "ko": "주된 걸림돌"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
