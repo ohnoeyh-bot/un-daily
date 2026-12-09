@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-09",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "published": "2026-12-08T12:00:00.000Z",
+      "original_title": "Nearly 4 million Syrians return home two years after political transition",
+      "headline": "Nearly 4 million Syrians return home after political transition",
+      "headline_ko": "정치적 전환 이후 시리아인 약 400만 명 귀환",
+      "summary_en": "The UN refugee agency says nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition. It called for sustained international support, warning that humanitarian funding falls short, with funding for its Syria response dropping by nearly half since 2024.",
+      "summary_ko": "유엔난민기구는 정치적 전환 이후 2년 동안 약 400만 명의 시리아 난민과 국내 실향민이 고향으로 돌아왔다고 밝혔다. 기구는 인도적 지원 자금이 부족하다고 경고하며 지속적인 국제 지원을 촉구했는데, 시리아 대응 자금은 2024년 이후 거의 절반으로 줄었다.",
+      "background_ko": "시리아는 2011년부터 오랫동안 내전을 겪으면서 수많은 사람이 집을 떠나 다른 나라나 국내 다른 지역으로 피난했어요. 유엔난민기구(UNHCR)는 전 세계 난민을 보호하고 돕는 유엔 기관이에요. 난민이 돌아오려면 집, 학교, 병원 같은 기반이 다시 갖춰져야 해서 돈과 지원이 많이 필요해요.",
+      "vocab": [
+        {
+          "en": "internally displaced people",
+          "ko": "국내 실향민"
+        },
+        {
+          "en": "call for",
+          "ko": "~을 촉구하다"
+        },
+        {
+          "en": "sustained",
+          "ko": "지속적인"
+        },
+        {
+          "en": "fall short",
+          "ko": "부족하다, 못 미치다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "return home",
+          "ko": "고향으로 돌아가다"
+        },
+        {
+          "en": "political transition",
+          "ko": "정치적 전환"
+        },
+        {
+          "en": "refugee agency",
+          "ko": "난민 기구"
+        },
+        {
+          "en": "refugees",
+          "ko": "난민"
+        },
+        {
+          "en": "internally displaced people",
+          "ko": "국내 실향민"
+        },
+        {
+          "en": "called for",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "sustained",
+          "ko": "지속적인"
+        },
+        {
+          "en": "humanitarian funding",
+          "ko": "인도적 지원 자금"
+        },
+        {
+          "en": "falls short",
+          "ko": "부족하다"
+        },
+        {
+          "en": "response",
+          "ko": "대응"
+        },
+        {
+          "en": "dropping by nearly half",
+          "ko": "거의 절반으로 줄어드는"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:56:50.000Z",
+      "original_title": "Far right takes power in German state for first time since World War Two",
+      "headline": "Far-right AfD takes control of German state for first time",
+      "headline_ko": "극우 AfD, 독일 주정부 처음으로 장악",
+      "summary_en": "Lawmakers in Saxony-Anhalt elected AfD politician Ulrich Siegmund as state premier, the first far-right regional government in Germany since World War Two. He won with support from five MPs outside his party. Chancellor Friedrich Merz warned of a \"profound turning-point\", while the AfD celebrated the end of mainstream parties' \"firewall\" against it.",
+      "summary_ko": "작센안할트주 의원들이 AfD 소속 울리히 지크문트를 주총리로 선출해, 제2차 세계대전 이후 독일 최초의 극우 지방정부가 탄생했다. 그는 다른 정당 의원 5명의 지지를 얻어 당선됐다. 프리드리히 메르츠 총리는 '중대한 전환점'이라고 경고했고, AfD는 주류 정당들의 자당 배제 '방화벽'이 끝났다고 환영했다.",
+      "background_ko": "AfD(독일을 위한 대안)는 2013년에 생긴 정당으로, 이민 반대 등 강경한 주장으로 지지를 넓혀 왔어요. 독일은 나치 시대의 역사 때문에 극우 세력을 특히 경계해서, 주요 정당들이 극우와는 손잡지 않는다는 '방화벽' 원칙을 지켜 왔어요. 독일은 연방국가라 각 주가 자체 의회와 정부를 가지고 있어요.",
+      "vocab": [
+        {
+          "en": "state premier",
+          "ko": "주총리"
+        },
+        {
+          "en": "turning-point",
+          "ko": "전환점"
+        },
+        {
+          "en": "mainstream parties",
+          "ko": "주류 정당"
+        },
+        {
+          "en": "far-right",
+          "ko": "극우의"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Far-right",
+          "ko": "극우의"
+        },
+        {
+          "en": "takes control",
+          "ko": "장악하다"
+        },
+        {
+          "en": "Lawmakers",
+          "ko": "의원들"
+        },
+        {
+          "en": "elected",
+          "ko": "선출했다"
+        },
+        {
+          "en": "state premier",
+          "ko": "주총리"
+        },
+        {
+          "en": "regional government",
+          "ko": "지방정부"
+        },
+        {
+          "en": "MPs",
+          "ko": "의원들"
+        },
+        {
+          "en": "Chancellor",
+          "ko": "(독일) 총리"
+        },
+        {
+          "en": "warned",
+          "ko": "경고했다"
+        },
+        {
+          "en": "profound",
+          "ko": "중대한, 심오한"
+        },
+        {
+          "en": "turning-point",
+          "ko": "전환점"
+        },
+        {
+          "en": "celebrated",
+          "ko": "환영했다, 축하했다"
+        },
+        {
+          "en": "mainstream parties",
+          "ko": "주류 정당"
+        },
+        {
+          "en": "firewall",
+          "ko": "방화벽(극우 배제 원칙)"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2839 (2026)"
+}
