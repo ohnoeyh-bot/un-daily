@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-10",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "published": "2026-12-09T12:00:00.000Z",
+      "original_title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "headline": "WHO calls for six-month truce in DR Congo to fight Ebola",
+      "headline_ko": "WHO, 에볼라 대응 위해 콩고민주공화국에 6개월 휴전 촉구",
+      "summary_en": "The WHO chief asked the UN Security Council for a six-month humanitarian truce in the Democratic Republic of Congo so health teams can contain Ebola. The outbreak has caused 12,700 confirmed cases and 6,300 deaths since May, and the virus is still spreading in four provinces where violence continues.",
+      "summary_ko": "세계보건기구(WHO) 사무총장은 보건팀이 에볼라를 억제할 수 있도록 콩고민주공화국에서 6개월간 인도적 휴전을 시행해 달라고 유엔 안전보장이사회에 요청했다. 이번 발병으로 5월 이후 확진자 1만 2,700명, 사망자 6,300명이 나왔으며, 폭력 사태가 계속되는 4개 주에서는 바이러스가 여전히 퍼지고 있다.",
+      "background_ko": "에볼라는 감염자의 체액을 통해 퍼지는 치명적인 바이러스 질환이에요. 콩고민주공화국 동부는 수십 년째 여러 무장단체가 싸우는 분쟁 지역이라 의료진이 환자에게 접근하기가 무척 어려워요. 유엔 안전보장이사회는 국제 평화와 안보 문제를 다루고 결의안을 채택하는 유엔의 핵심 기구예요.",
+      "vocab": [
+        {
+          "en": "humanitarian truce",
+          "ko": "인도적 휴전"
+        },
+        {
+          "en": "contain",
+          "ko": "억제하다, 확산을 막다"
+        },
+        {
+          "en": "confirmed cases",
+          "ko": "확진 사례"
+        },
+        {
+          "en": "outbreak",
+          "ko": "(질병의) 발생, 발병"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "truce",
+          "ko": "휴전"
+        },
+        {
+          "en": "chief",
+          "ko": "수장, 대표"
+        },
+        {
+          "en": "UN Security Council",
+          "ko": "유엔 안전보장이사회"
+        },
+        {
+          "en": "humanitarian",
+          "ko": "인도적인"
+        },
+        {
+          "en": "Democratic Republic of Congo",
+          "ko": "콩고민주공화국"
+        },
+        {
+          "en": "health teams",
+          "ko": "보건팀, 의료팀"
+        },
+        {
+          "en": "contain",
+          "ko": "억제하다"
+        },
+        {
+          "en": "outbreak",
+          "ko": "발병, 유행"
+        },
+        {
+          "en": "confirmed cases",
+          "ko": "확진 사례"
+        },
+        {
+          "en": "provinces",
+          "ko": "주(지방 행정구역)"
+        },
+        {
+          "en": "violence",
+          "ko": "폭력 사태"
+        },
+        {
+          "en": "spreading",
+          "ko": "퍼지는"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+      "published": "2026-12-10T09:25:15.000Z",
+      "original_title": "Global temperatures exceed 2 degrees for first time on record",
+      "headline": "Global temperatures pass 2C above pre-industrial levels for first time",
+      "headline_ko": "세계 기온, 사상 처음으로 산업화 이전보다 2도 넘게 상승",
+      "summary_en": "November was the first month on record when global average temperatures were more than 2C above pre-industrial levels, the EU's Copernicus service said. It was the warmest November on record, putting 2026 on course to become the hottest year yet. An exceptionally strong El Nino is partly driving the surge.",
+      "summary_ko": "EU의 코페르니쿠스 기후변화서비스는 11월이 세계 평균 기온이 산업화 이전보다 2도 넘게 높았던 관측 사상 첫 달이었다고 밝혔다. 이는 기록상 가장 따뜻한 11월로, 2026년은 역대 가장 더운 해가 될 전망이다. 이례적으로 강력한 엘니뇨가 이번 기온 급등의 원인 중 하나다.",
+      "background_ko": "'산업화 이전 수준'은 석탄·석유 같은 화석연료를 대량으로 쓰기 전인 1800년대 후반의 평균 기온을 말해요. 2015년 파리협정에서 세계 각국은 기온 상승을 1.5도로 제한하도록 노력하기로 했어요. 엘니뇨는 열대 태평양 바닷물이 평소보다 따뜻해지는 자연 현상으로, 전 세계 날씨에 영향을 줘요.",
+      "vocab": [
+        {
+          "en": "pre-industrial levels",
+          "ko": "산업화 이전 수준"
+        },
+        {
+          "en": "on course to",
+          "ko": "~할 것으로 보이는, ~할 추세인"
+        },
+        {
+          "en": "exceptionally",
+          "ko": "이례적으로, 유난히"
+        },
+        {
+          "en": "surge",
+          "ko": "급등, 급증"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "exceed",
+          "ko": "넘다, 초과하다"
+        },
+        {
+          "en": "on record",
+          "ko": "기록상, 관측 사상"
+        },
+        {
+          "en": "global average temperatures",
+          "ko": "세계 평균 기온"
+        },
+        {
+          "en": "pre-industrial levels",
+          "ko": "산업화 이전 수준"
+        },
+        {
+          "en": "warmest",
+          "ko": "가장 따뜻한"
+        },
+        {
+          "en": "on course to",
+          "ko": "~할 추세인"
+        },
+        {
+          "en": "hottest",
+          "ko": "가장 더운"
+        },
+        {
+          "en": "exceptionally",
+          "ko": "이례적으로"
+        },
+        {
+          "en": "El Nino",
+          "ko": "엘니뇨(해수 온난화 현상)"
+        },
+        {
+          "en": "partly",
+          "ko": "부분적으로"
+        },
+        {
+          "en": "driving",
+          "ko": "초래하는, 이끄는"
+        },
+        {
+          "en": "surge",
+          "ko": "급등"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2840 (2026)"
+}
