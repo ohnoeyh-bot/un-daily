@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-12",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+      "published": "2026-12-12T12:14:09.000Z",
+      "original_title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "headline": "Russia and Ukraine agree two holiday truces and major prisoner swap",
+      "headline_ko": "러시아와 우크라이나, 두 차례 연휴 휴전과 대규모 포로 교환 합의",
+      "summary_en": "After phone calls with Donald Trump, Russia and Ukraine agreed two short truces covering New Year and Orthodox Christmas. They also finalised a swap of 3,404 prisoners, the war's largest. Past truces have repeatedly collapsed amid mutual accusations, and the deal followed a deadly day of attacks in Kyiv and Zaporizhzhia.",
+      "summary_ko": "도널드 트럼프와의 전화 통화 이후, 러시아와 우크라이나는 새해와 정교회 성탄절 기간의 짧은 휴전 두 차례에 합의했다. 양측은 또한 이번 전쟁 중 최대 규모인 3,404명의 포로 교환을 확정했다. 과거의 휴전은 상호 비난 속에 거듭 무너졌으며, 이번 합의는 키이우와 자포리자에서 치명적인 공격이 있었던 날 이후에 나왔다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 그 뒤로 전쟁이 계속되고 있어요. 정교회는 율리우스력을 따르기 때문에 성탄절을 1월 7일에 기념해요. 포로 교환은 두 나라가 아직 협력하는 몇 안 되는 분야 중 하나예요.",
+      "vocab": [
+        {
+          "en": "finalised",
+          "ko": "최종 확정했다"
+        },
+        {
+          "en": "truces",
+          "ko": "휴전"
+        },
+        {
+          "en": "mutual accusations",
+          "ko": "상호 비난"
+        },
+        {
+          "en": "collapsed",
+          "ko": "무너졌다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "holiday truces",
+          "ko": "연휴 휴전"
+        },
+        {
+          "en": "prisoner swap",
+          "ko": "포로 교환"
+        },
+        {
+          "en": "phone calls",
+          "ko": "전화 통화"
+        },
+        {
+          "en": "truces",
+          "ko": "휴전"
+        },
+        {
+          "en": "Orthodox Christmas",
+          "ko": "정교회 성탄절"
+        },
+        {
+          "en": "finalised",
+          "ko": "최종 확정했다"
+        },
+        {
+          "en": "swap",
+          "ko": "교환"
+        },
+        {
+          "en": "repeatedly",
+          "ko": "거듭"
+        },
+        {
+          "en": "collapsed",
+          "ko": "무너졌다"
+        },
+        {
+          "en": "amid",
+          "ko": "~속에서"
+        },
+        {
+          "en": "mutual accusations",
+          "ko": "상호 비난"
+        },
+        {
+          "en": "deadly",
+          "ko": "치명적인"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "published": "2026-12-11T12:00:00.000Z",
+      "original_title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "headline": "Fighting hampers Ebola response as DR Congo cases top 13,000",
+      "headline_ko": "콩고민주공화국 에볼라 확진 1만 3천 명 넘어… 교전이 대응 방해",
+      "summary_en": "An Ebola outbreak in the eastern Democratic Republic of the Congo has passed 13,000 confirmed cases and nearly 6,500 deaths since May. Fighting near a displacement camp in Ituri is disrupting efforts to contain it. The WHO chief has urged warring parties to observe a six-month humanitarian truce.",
+      "summary_ko": "콩고민주공화국 동부의 에볼라 유행으로 5월 이후 확진자가 1만 3천 명을 넘었고 사망자는 약 6,500명에 이르렀다. 이투리의 피란민 캠프 인근 교전이 확산 억제 노력을 방해하고 있다. 세계보건기구(WHO) 사무총장은 교전 당사자들에게 6개월간의 인도주의적 휴전을 지킬 것을 촉구했다.",
+      "background_ko": "에볼라는 감염자의 체액을 통해 퍼지는 매우 치명적인 바이러스 질병이에요. 콩고민주공화국 동부는 여러 무장단체가 수십 년째 싸워 온 불안정한 지역이라, 의료진이 환자에게 접근하기 어려워요. WHO는 국제 보건 문제를 다루는 유엔 기구예요.",
+      "vocab": [
+        {
+          "en": "outbreak",
+          "ko": "(질병의) 발생, 유행"
+        },
+        {
+          "en": "contain",
+          "ko": "억제하다, 확산을 막다"
+        },
+        {
+          "en": "displacement camp",
+          "ko": "피란민 캠프"
+        },
+        {
+          "en": "humanitarian truce",
+          "ko": "인도주의적 휴전"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "hampers",
+          "ko": "방해하다"
+        },
+        {
+          "en": "response",
+          "ko": "대응"
+        },
+        {
+          "en": "top",
+          "ko": "넘다"
+        },
+        {
+          "en": "outbreak",
+          "ko": "(질병) 유행"
+        },
+        {
+          "en": "confirmed cases",
+          "ko": "확진 사례"
+        },
+        {
+          "en": "displacement camp",
+          "ko": "피란민 캠프"
+        },
+        {
+          "en": "disrupting",
+          "ko": "방해하는"
+        },
+        {
+          "en": "contain",
+          "ko": "억제하다"
+        },
+        {
+          "en": "chief",
+          "ko": "수장, 사무총장"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "warring parties",
+          "ko": "교전 당사자"
+        },
+        {
+          "en": "observe",
+          "ko": "지키다"
+        },
+        {
+          "en": "humanitarian truce",
+          "ko": "인도주의적 휴전"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2840 (2026)"
+}
