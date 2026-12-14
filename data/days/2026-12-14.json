@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-14",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+      "published": "2026-12-14T09:06:21.000Z",
+      "original_title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+      "headline": "Kuwait condemns Iranian drone and missile attack on air base",
+      "headline_ko": "쿠웨이트, 공군기지 겨냥한 이란의 드론·미사일 공격 규탄",
+      "summary_en": "Iran's IRGC said it launched drones and missiles at a US communications control centre at Kuwait's Ali al Salem air base. Kuwait called the attack a 'flagrant violation'. Its army said air defences countered 'hostile drone attacks' and warned of potential explosions.",
+      "summary_ko": "이란 혁명수비대(IRGC)는 쿠웨이트 알리 알살렘 공군기지에 있는 미국 통신 통제센터를 향해 드론과 미사일을 발사했다고 밝혔다. 쿠웨이트는 이번 공격을 '명백한 위반'이라고 규탄했다. 쿠웨이트군은 방공망이 '적대적 드론 공격'에 대응했다고 밝히며 폭발 가능성을 경고했다.",
+      "background_ko": "IRGC는 이란 혁명수비대로, 정규군과 별도로 움직이는 이란의 강력한 군사 조직이에요. 쿠웨이트는 페르시아만에 있는 작은 산유국인데, 미국과 가까운 관계라 미군 기지가 있어요. 그래서 이란과 미국이 충돌하면 주변 걸프 국가들도 휘말릴 위험이 커요.",
+      "vocab": [
+        {
+          "en": "flagrant violation",
+          "ko": "명백한 위반"
+        },
+        {
+          "en": "condemn",
+          "ko": "규탄하다"
+        },
+        {
+          "en": "countered",
+          "ko": "대응했다, 막아냈다"
+        },
+        {
+          "en": "hostile",
+          "ko": "적대적인"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "condemns",
+          "ko": "규탄하다"
+        },
+        {
+          "en": "drone",
+          "ko": "드론, 무인기"
+        },
+        {
+          "en": "missile",
+          "ko": "미사일"
+        },
+        {
+          "en": "air base",
+          "ko": "공군기지"
+        },
+        {
+          "en": "IRGC",
+          "ko": "이란 혁명수비대"
+        },
+        {
+          "en": "launched",
+          "ko": "발사했다"
+        },
+        {
+          "en": "communications control centre",
+          "ko": "통신 통제센터"
+        },
+        {
+          "en": "called",
+          "ko": "~라고 칭했다"
+        },
+        {
+          "en": "flagrant violation",
+          "ko": "명백한 위반"
+        },
+        {
+          "en": "air defences",
+          "ko": "방공망"
+        },
+        {
+          "en": "countered",
+          "ko": "대응했다"
+        },
+        {
+          "en": "hostile",
+          "ko": "적대적인"
+        },
+        {
+          "en": "potential explosions",
+          "ko": "폭발 가능성"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T10:00:36.000Z",
+      "original_title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "headline": "Nigeria ranked world's second-deadliest conflict nation after Ukraine",
+      "headline_ko": "나이지리아, 우크라이나에 이어 세계 두 번째로 분쟁 사망자 많은 나라",
+      "summary_en": "A report by conflict monitor Acled says more than 15,400 people were killed in Nigeria in the year to 30 November, making it the second-deadliest country after Ukraine. Jihadist activity, banditry and intercommunal clashes drove the rise. The violence has raised security concerns ahead of the January 2027 presidential election.",
+      "summary_ko": "분쟁 감시단체 Acled의 보고서에 따르면, 11월 30일까지 1년간 나이지리아에서 1만 5,400명 이상이 숨져 우크라이나에 이어 두 번째로 사망자가 많은 나라가 됐다. 지하디스트 활동, 무장 강도, 공동체 간 충돌이 증가를 이끌었다. 이 폭력 사태로 2027년 1월 대선을 앞두고 치안 우려가 커지고 있다.",
+      "background_ko": "나이지리아는 아프리카에서 인구가 가장 많은 나라예요. 북동부에서는 보코하람 같은 이슬람 무장단체가 오랫동안 활동해 왔고, 중부에서는 농민과 유목민이 땅을 두고 자주 충돌해요. Acled는 전 세계 분쟁과 폭력 사건을 기록하고 분석하는 독립 연구 프로젝트예요.",
+      "vocab": [
+        {
+          "en": "conflict monitor",
+          "ko": "분쟁 감시 단체"
+        },
+        {
+          "en": "drove the rise",
+          "ko": "증가를 이끌었다"
+        },
+        {
+          "en": "intercommunal clashes",
+          "ko": "공동체 간 충돌"
+        },
+        {
+          "en": "ahead of",
+          "ko": "~을 앞두고"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ranked",
+          "ko": "순위가 매겨진"
+        },
+        {
+          "en": "deadliest",
+          "ko": "가장 치명적인"
+        },
+        {
+          "en": "conflict",
+          "ko": "분쟁"
+        },
+        {
+          "en": "conflict monitor",
+          "ko": "분쟁 감시 단체"
+        },
+        {
+          "en": "in the year to",
+          "ko": "~까지 1년간"
+        },
+        {
+          "en": "Jihadist",
+          "ko": "지하디스트(이슬람 무장 성전주의자)"
+        },
+        {
+          "en": "banditry",
+          "ko": "무장 강도 행위"
+        },
+        {
+          "en": "intercommunal clashes",
+          "ko": "공동체 간 충돌"
+        },
+        {
+          "en": "drove",
+          "ko": "이끌었다, 원인이 되었다"
+        },
+        {
+          "en": "raised",
+          "ko": "불러일으켰다"
+        },
+        {
+          "en": "security concerns",
+          "ko": "치안 우려"
+        },
+        {
+          "en": "ahead of",
+          "ko": "~을 앞두고"
+        },
+        {
+          "en": "presidential election",
+          "ko": "대통령 선거"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2840 (2026)"
+}
