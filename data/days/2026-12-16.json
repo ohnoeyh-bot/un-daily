@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-16",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+      "published": "2026-12-15T16:18:17.000Z",
+      "original_title": "Russia and Ukraine conduct largest prisoner swap of war",
+      "headline": "Russia and Ukraine complete largest prisoner swap of the war",
+      "headline_ko": "러시아와 우크라이나, 전쟁 중 최대 규모 포로 교환 실시",
+      "summary_en": "Russia and Ukraine exchanged 1,000 prisoners of war, 500 from each side, in Belarus, with the US and UAE acting as mediators. Further exchanges are expected. Russia also announced three 48-hour ceasefires over the Christmas and New Year holidays, which Ukraine supports.",
+      "summary_ko": "러시아와 우크라이나가 미국과 아랍에미리트의 중재로 벨라루스에서 양측 각 500명씩, 총 1,000명의 전쟁 포로를 교환했다. 추가 교환이 예정되어 있다. 러시아는 또한 크리스마스와 새해 연휴 기간에 48시간 휴전을 세 차례 실시한다고 발표했으며, 우크라이나는 이를 지지하고 있다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 그 뒤로 전쟁이 계속되고 있어. 벨라루스는 러시아와 가까운 나라로, 러시아·우크라이나 두 나라와 모두 국경을 맞대고 있어. 전쟁 중에도 양측은 인도주의 차원에서 여러 번 포로를 교환해 왔어.",
+      "vocab": [
+        {
+          "en": "prisoners of war",
+          "ko": "전쟁 포로"
+        },
+        {
+          "en": "acting as mediators",
+          "ko": "중재자 역할을 하며"
+        },
+        {
+          "en": "further exchanges",
+          "ko": "추가 교환"
+        },
+        {
+          "en": "ceasefires",
+          "ko": "휴전"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "prisoner swap",
+          "ko": "포로 교환"
+        },
+        {
+          "en": "exchanged",
+          "ko": "교환했다"
+        },
+        {
+          "en": "prisoners of war",
+          "ko": "전쟁 포로"
+        },
+        {
+          "en": "UAE",
+          "ko": "아랍에미리트"
+        },
+        {
+          "en": "acting as",
+          "ko": "~의 역할을 하며"
+        },
+        {
+          "en": "mediators",
+          "ko": "중재자"
+        },
+        {
+          "en": "Further",
+          "ko": "추가의"
+        },
+        {
+          "en": "are expected",
+          "ko": "예정되어 있다"
+        },
+        {
+          "en": "announced",
+          "ko": "발표했다"
+        },
+        {
+          "en": "ceasefires",
+          "ko": "휴전"
+        },
+        {
+          "en": "holidays",
+          "ko": "연휴"
+        },
+        {
+          "en": "supports",
+          "ko": "지지하다"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T17:32:27.000Z",
+      "original_title": "UN decries Haiti raids that killed nearly 300 people",
+      "headline": "UN raises concern over Haiti gang raids that killed nearly 300",
+      "headline_ko": "유엔, 약 300명 숨진 아이티 갱단 소탕 작전에 우려 표명",
+      "summary_en": "The UN says 297 people were killed and 150 injured in a security operation against gangs near Haiti's capital, Port-au-Prince, between 2 and 10 December. UN rights chief Volker Türk condemned the gangs' abuses but called for a prompt investigation into how the operation, involving Salvadorean soldiers, was conducted.",
+      "summary_ko": "유엔은 12월 2일부터 10일까지 아이티 수도 포르토프랭스 인근에서 벌어진 갱단 소탕 작전으로 297명이 숨지고 150명이 다쳤다고 밝혔다. 폴커 튀르크 유엔 인권최고대표는 갱단의 인권 침해를 규탄하면서도, 엘살바도르 군인들이 참여한 이번 작전이 어떻게 수행되었는지 신속히 조사해야 한다고 촉구했다.",
+      "background_ko": "아이티는 카리브해에 있는 나라로, 아메리카 대륙에서 가장 가난한 나라야. 몇 년째 무장 갱단이 수도를 포함한 넓은 지역을 장악하면서 치안이 크게 무너졌어. 유엔 인권최고대표는 전 세계 인권 문제를 감시하고 목소리를 내는 유엔의 인권 책임자야.",
+      "vocab": [
+        {
+          "en": "security operation",
+          "ko": "치안 작전"
+        },
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "called for",
+          "ko": "~을 촉구했다"
+        },
+        {
+          "en": "prompt investigation",
+          "ko": "신속한 조사"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "raises concern",
+          "ko": "우려를 표하다"
+        },
+        {
+          "en": "raids",
+          "ko": "급습, 소탕 작전"
+        },
+        {
+          "en": "injured",
+          "ko": "부상당한"
+        },
+        {
+          "en": "security operation",
+          "ko": "치안 작전"
+        },
+        {
+          "en": "gangs",
+          "ko": "갱단"
+        },
+        {
+          "en": "capital",
+          "ko": "수도"
+        },
+        {
+          "en": "rights chief",
+          "ko": "인권 최고 책임자"
+        },
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "abuses",
+          "ko": "(인권) 침해, 학대"
+        },
+        {
+          "en": "called for",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "prompt",
+          "ko": "신속한"
+        },
+        {
+          "en": "investigation",
+          "ko": "조사"
+        },
+        {
+          "en": "involving",
+          "ko": "~이 참여한"
+        },
+        {
+          "en": "Salvadorean",
+          "ko": "엘살바도르의"
+        },
+        {
+          "en": "conducted",
+          "ko": "수행된"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2840 (2026)"
+}
