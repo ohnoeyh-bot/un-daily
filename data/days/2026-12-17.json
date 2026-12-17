@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-17",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "published": "2026-12-16T12:00:00.000Z",
+      "original_title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "headline": "Israeli fire kills four Nepalese UN peacekeepers in the Golan",
+      "headline_ko": "이스라엘군 사격으로 골란고원의 네팔 출신 유엔 평화유지군 4명 사망",
+      "summary_en": "Four Nepalese peacekeepers were killed and ten wounded when Israeli military fire struck their UN position in the Golan demilitarised zone. Israel acknowledged the strike, called it unintentional and pledged an investigation. Syria condemned it as a blatant violation of international law.",
+      "summary_ko": "골란고원 비무장지대에 있는 유엔 초소가 이스라엘군의 사격을 받아 네팔 출신 평화유지군 4명이 숨지고 10명이 다쳤습니다. 이스라엘은 사격 사실을 인정하며 의도하지 않은 것이라고 밝히고 조사를 약속했습니다. 시리아는 이를 국제법을 노골적으로 위반한 행위라고 규탄했습니다.",
+      "background_ko": "골란고원은 이스라엘과 시리아 사이에 있는 고원 지대로, 이스라엘이 1967년 전쟁 때 점령한 뒤 오랫동안 분쟁 지역이 되어 왔어요. 1974년 양국 군대를 떼어 놓기 위해 비무장지대가 만들어졌고, 유엔 병력분리감시군(UNDOF)이 그곳을 감시하고 있어요. 유엔 평화유지군은 여러 나라에서 파견된 군인들로, 파란 헬멧을 써서 '블루 헬멧'이라고도 불려요.",
+      "vocab": [
+        {
+          "en": "acknowledged",
+          "ko": "인정했다"
+        },
+        {
+          "en": "pledged",
+          "ko": "약속했다"
+        },
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "blatant violation",
+          "ko": "노골적인 위반"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "peacekeepers",
+          "ko": "평화유지군"
+        },
+        {
+          "en": "Nepalese",
+          "ko": "네팔의"
+        },
+        {
+          "en": "wounded",
+          "ko": "부상당한"
+        },
+        {
+          "en": "struck",
+          "ko": "타격했다"
+        },
+        {
+          "en": "position",
+          "ko": "초소, 진지"
+        },
+        {
+          "en": "demilitarised zone",
+          "ko": "비무장지대"
+        },
+        {
+          "en": "acknowledged",
+          "ko": "인정했다"
+        },
+        {
+          "en": "strike",
+          "ko": "공격, 타격"
+        },
+        {
+          "en": "unintentional",
+          "ko": "의도하지 않은"
+        },
+        {
+          "en": "pledged",
+          "ko": "약속했다"
+        },
+        {
+          "en": "investigation",
+          "ko": "조사"
+        },
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "blatant",
+          "ko": "노골적인"
+        },
+        {
+          "en": "violation",
+          "ko": "위반"
+        },
+        {
+          "en": "international law",
+          "ko": "국제법"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "published": "2026-12-17T03:35:09.000Z",
+      "original_title": "India and EU sign trade deal covering 2 billion people",
+      "headline": "India and EU sign trade deal covering two billion people",
+      "headline_ko": "인도와 EU, 20억 명 아우르는 무역협정 체결",
+      "summary_en": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people and almost a quarter of global GDP. The deal will cut tariffs on most goods, opening new markets for both sides.",
+      "summary_ko": "인도와 유럽연합(EU)이 20억 명 규모의 시장과 전 세계 GDP의 약 4분의 1을 아우르는 획기적인 자유무역협정에 서명했습니다. 이 협정은 대부분 상품의 관세를 낮춰 양측 모두에게 새로운 시장을 열어 줄 것입니다.",
+      "background_ko": "인도는 세계에서 인구가 가장 많은 나라이고, EU는 27개 유럽 국가가 모인 거대한 경제 공동체예요. 자유무역협정(FTA)은 나라끼리 수입품에 붙는 세금인 관세를 줄이거나 없애서 무역을 쉽게 만드는 약속이에요. 인도와 EU는 이 협정을 놓고 오랜 기간 협상을 이어 왔어요.",
+      "vocab": [
+        {
+          "en": "landmark",
+          "ko": "획기적인"
+        },
+        {
+          "en": "free trade agreement",
+          "ko": "자유무역협정"
+        },
+        {
+          "en": "cut tariffs",
+          "ko": "관세를 낮추다"
+        },
+        {
+          "en": "opening new markets",
+          "ko": "새로운 시장을 열다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "trade deal",
+          "ko": "무역협정"
+        },
+        {
+          "en": "landmark",
+          "ko": "획기적인"
+        },
+        {
+          "en": "free trade agreement",
+          "ko": "자유무역협정"
+        },
+        {
+          "en": "covering",
+          "ko": "아우르는, 포괄하는"
+        },
+        {
+          "en": "market",
+          "ko": "시장"
+        },
+        {
+          "en": "quarter",
+          "ko": "4분의 1"
+        },
+        {
+          "en": "global GDP",
+          "ko": "세계 국내총생산"
+        },
+        {
+          "en": "tariffs",
+          "ko": "관세"
+        },
+        {
+          "en": "goods",
+          "ko": "상품"
+        },
+        {
+          "en": "both sides",
+          "ko": "양측"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2841 (2026)"
+}
