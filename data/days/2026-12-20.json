@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-20",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "published": "2026-12-19T23:11:19.000Z",
+      "original_title": "UN set for caretaker leader: Here’s what we know",
+      "headline": "UN prepares to appoint caretaker leader as secretary-general search stalls",
+      "headline_ko": "사무총장 선출이 난항을 겪자 유엔, 임시 지도자 임명 준비",
+      "summary_en": "The UN Security Council will meet on Monday to formalise its choice of an interim leader, as Antonio Guterres's term ends on December 31. After 11 informal polls, no candidate has won over all five permanent members. The caretaker would initially serve for two months, and the General Assembly will make the final decision.",
+      "summary_ko": "안토니우 구테흐스의 임기가 12월 31일에 끝나는 가운데, 유엔 안전보장이사회는 월요일에 회의를 열어 임시 지도자 선택을 공식화할 예정이다. 11차례의 비공식 투표에도 5개 상임이사국 모두의 지지를 얻은 후보는 없었다. 임시 지도자는 우선 두 달간 재임하며, 최종 결정은 유엔 총회가 내린다.",
+      "background_ko": "유엔 사무총장은 유엔을 대표하는 최고 행정 책임자로, 임기는 보통 5년이에요. 안보리가 후보를 추천하고 총회가 승인하는데, 미국·중국·러시아·영국·프랑스 5개 상임이사국은 거부권이 있어서 한 나라만 반대해도 후보가 될 수 없어요. 그래서 강대국 사이 의견이 갈리면 선출이 쉽게 막힐 수 있답니다.",
+      "vocab": [
+        {
+          "en": "formalise",
+          "ko": "공식화하다"
+        },
+        {
+          "en": "interim leader",
+          "ko": "임시 지도자"
+        },
+        {
+          "en": "win over",
+          "ko": "~의 지지를 얻다"
+        },
+        {
+          "en": "caretaker",
+          "ko": "임시 관리자"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "caretaker",
+          "ko": "임시 관리자, 대행"
+        },
+        {
+          "en": "stalls",
+          "ko": "교착 상태에 빠지다"
+        },
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "formalise",
+          "ko": "공식화하다"
+        },
+        {
+          "en": "interim",
+          "ko": "임시의"
+        },
+        {
+          "en": "term",
+          "ko": "임기"
+        },
+        {
+          "en": "informal polls",
+          "ko": "비공식 투표"
+        },
+        {
+          "en": "won over",
+          "ko": "지지를 얻다"
+        },
+        {
+          "en": "permanent members",
+          "ko": "상임이사국"
+        },
+        {
+          "en": "initially",
+          "ko": "처음에, 우선"
+        },
+        {
+          "en": "General Assembly",
+          "ko": "유엔 총회"
+        },
+        {
+          "en": "secretary-general",
+          "ko": "사무총장"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:22:40.000Z",
+      "original_title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "headline": "Romania blames Russia for drone attacks on three cargo ships",
+      "headline_ko": "루마니아, 화물선 3척 드론 공격 배후로 러시아 지목",
+      "summary_en": "Romania's president, Nicușor Dan, said there is \"no doubt\" that drones which struck three cargo ships off Romania's coast on Friday were launched from Russian-occupied Crimea. One ship's Turkish captain is reportedly missing. Russia denies targeting merchant shipping in the Black Sea corridor Ukraine uses to export grain.",
+      "summary_ko": "루마니아의 니쿠쇼르 단 대통령은 금요일 루마니아 연안에서 화물선 3척을 공격한 드론이 러시아가 점령한 크림반도에서 발사됐다는 데 \"의심의 여지가 없다\"고 말했다. 선박 한 척의 튀르키예인 선장이 실종된 것으로 알려졌다. 러시아는 우크라이나가 곡물 수출에 쓰는 흑해 항로의 상선을 겨냥하지 않았다고 부인한다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 2014년에는 우크라이나 땅인 크림반도를 병합했어요. 우크라이나는 세계적인 곡물 수출국이라 흑해 바닷길이 무척 중요해요. 루마니아는 우크라이나와 국경을 맞댄 나토 회원국이어서, 공격이 나토 전체의 안보 문제로 커질 수 있답니다.",
+      "vocab": [
+        {
+          "en": "there is no doubt",
+          "ko": "의심의 여지가 없다"
+        },
+        {
+          "en": "reportedly",
+          "ko": "전해진 바에 따르면"
+        },
+        {
+          "en": "merchant shipping",
+          "ko": "상선 운항"
+        },
+        {
+          "en": "corridor",
+          "ko": "통로, 항로"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "blames",
+          "ko": "책임을 돌리다"
+        },
+        {
+          "en": "drone attacks",
+          "ko": "드론 공격"
+        },
+        {
+          "en": "cargo ships",
+          "ko": "화물선"
+        },
+        {
+          "en": "struck",
+          "ko": "공격했다, 타격했다"
+        },
+        {
+          "en": "off Romania's coast",
+          "ko": "루마니아 연안에서"
+        },
+        {
+          "en": "launched",
+          "ko": "발사된"
+        },
+        {
+          "en": "Russian-occupied",
+          "ko": "러시아가 점령한"
+        },
+        {
+          "en": "reportedly",
+          "ko": "전해진 바에 따르면"
+        },
+        {
+          "en": "missing",
+          "ko": "실종된"
+        },
+        {
+          "en": "denies",
+          "ko": "부인하다"
+        },
+        {
+          "en": "targeting",
+          "ko": "겨냥하는"
+        },
+        {
+          "en": "merchant shipping",
+          "ko": "상선 운항"
+        },
+        {
+          "en": "corridor",
+          "ko": "항로, 통로"
+        },
+        {
+          "en": "grain",
+          "ko": "곡물"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2841 (2026)"
+}
