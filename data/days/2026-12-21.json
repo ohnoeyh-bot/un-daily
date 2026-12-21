@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-21",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "published": "2026-12-20T21:16:55.000Z",
+      "original_title": "What will the end of the UN mission in Lebanon mean?",
+      "headline": "UN peacekeepers to leave Lebanon, but Syria mission extended",
+      "headline_ko": "유엔 평화유지군, 레바논에서 철수 예정… 시리아 임무는 연장",
+      "summary_en": "The UN peacekeeping mission in Lebanon, known as UNIFIL, is due to end with a phased withdrawal, while the UN mission in Syria has been extended. Both missions operate in areas where Israeli forces are active and occupying territory in defiance of international law.",
+      "summary_ko": "UNIFIL로 알려진 레바논 주재 유엔 평화유지 임무가 단계적 철수를 통해 종료될 예정인 반면, 시리아 주재 유엔 임무는 연장되었다. 두 임무 모두 이스라엘군이 활동하며 국제법을 무시한 채 영토를 점령하고 있는 지역에서 운영된다.",
+      "background_ko": "UNIFIL은 1978년부터 레바논 남부에 주둔해 온 유엔 평화유지군이에요. 레바논 남부는 이스라엘과 무장단체 헤즈볼라가 오랫동안 충돌해 온 곳이라, 평화유지군이 국경 지역의 긴장을 낮추는 역할을 해 왔어요. 시리아에도 이스라엘과의 골란고원 접경 지역을 감시하는 유엔 임무가 있어요.",
+      "vocab": [
+        {
+          "en": "phased withdrawal",
+          "ko": "단계적 철수"
+        },
+        {
+          "en": "is due to",
+          "ko": "~할 예정이다"
+        },
+        {
+          "en": "in defiance of",
+          "ko": "~을 무시하고"
+        },
+        {
+          "en": "extended",
+          "ko": "연장된"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "peacekeepers",
+          "ko": "평화유지군"
+        },
+        {
+          "en": "peacekeeping mission",
+          "ko": "평화유지 임무"
+        },
+        {
+          "en": "is due to end",
+          "ko": "종료될 예정이다"
+        },
+        {
+          "en": "phased withdrawal",
+          "ko": "단계적 철수"
+        },
+        {
+          "en": "extended",
+          "ko": "연장된"
+        },
+        {
+          "en": "operate",
+          "ko": "활동하다"
+        },
+        {
+          "en": "forces",
+          "ko": "군대"
+        },
+        {
+          "en": "occupying",
+          "ko": "점령하는"
+        },
+        {
+          "en": "territory",
+          "ko": "영토"
+        },
+        {
+          "en": "in defiance of",
+          "ko": "~을 무시하고"
+        },
+        {
+          "en": "international law",
+          "ko": "국제법"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+      "published": "2026-12-21T01:46:28.000Z",
+      "original_title": "US Senate passes chip export controls amid Nvidia scandal",
+      "headline": "US Senate passes chip export controls amid Nvidia scandal",
+      "headline_ko": "엔비디아 스캔들 속 미국 상원, 반도체 수출 통제법 통과",
+      "summary_en": "The US Senate passed three bipartisan bills to stop advanced AI chips reaching China and other countries of concern, including rules requiring exported chips to be trackable. The vote follows a congressional investigation after Nvidia's most advanced chips reached China despite restrictions. The House is expected to approve similar legislation.",
+      "summary_ko": "미국 상원은 첨단 AI 반도체가 중국 및 기타 우려 국가로 흘러가는 것을 막기 위해 수출 반도체의 추적을 의무화하는 규정 등을 담은 초당적 법안 세 건을 통과시켰다. 이번 표결은 엔비디아의 최첨단 반도체가 규제에도 불구하고 중국에 들어간 뒤 시작된 의회 조사에 이어 나왔다. 하원도 유사한 법안을 승인할 것으로 예상된다.",
+      "background_ko": "엔비디아는 AI 개발에 꼭 필요한 고성능 반도체를 만드는 미국 회사예요. 미국은 국가안보를 이유로 첨단 반도체가 중국에 넘어가지 않도록 수출을 제한해 왔어요. 미국 의회는 상원과 하원으로 나뉘며, 법이 되려면 보통 두 곳 모두 통과해야 해요.",
+      "vocab": [
+        {
+          "en": "bipartisan",
+          "ko": "초당적인"
+        },
+        {
+          "en": "countries of concern",
+          "ko": "우려 국가"
+        },
+        {
+          "en": "despite restrictions",
+          "ko": "규제에도 불구하고"
+        },
+        {
+          "en": "legislation",
+          "ko": "법안, 입법"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "export controls",
+          "ko": "수출 통제"
+        },
+        {
+          "en": "amid",
+          "ko": "~가운데"
+        },
+        {
+          "en": "scandal",
+          "ko": "스캔들, 추문"
+        },
+        {
+          "en": "Senate",
+          "ko": "상원"
+        },
+        {
+          "en": "bipartisan",
+          "ko": "초당적인"
+        },
+        {
+          "en": "bills",
+          "ko": "법안"
+        },
+        {
+          "en": "advanced",
+          "ko": "첨단의"
+        },
+        {
+          "en": "countries of concern",
+          "ko": "우려 국가"
+        },
+        {
+          "en": "trackable",
+          "ko": "추적 가능한"
+        },
+        {
+          "en": "congressional investigation",
+          "ko": "의회 조사"
+        },
+        {
+          "en": "restrictions",
+          "ko": "규제"
+        },
+        {
+          "en": "the House",
+          "ko": "하원"
+        },
+        {
+          "en": "approve",
+          "ko": "승인하다"
+        },
+        {
+          "en": "legislation",
+          "ko": "법안"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2841 (2026)"
+}
