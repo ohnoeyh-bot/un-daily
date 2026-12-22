@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "published": "2026-12-21T12:00:00.000Z",
+      "original_title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "headline": "Security Council recommends Catherine Pollard as caretaker UN Secretary-General",
+      "headline_ko": "안전보장이사회, 캐서린 폴라드를 임시 유엔 사무총장으로 추천",
+      "summary_en": "The UN Security Council adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General from 1 January to 28 February 2027. She would not be considered for the permanent post. Pollard, from Guyana, joined the UN in 1989.",
+      "summary_ko": "유엔 안전보장이사회는 캐서린 폴라드를 2027년 1월 1일부터 2월 28일까지 임시 사무총장으로 임명하도록 총회에 권고하는 결의안을 채택했다. 그녀는 정식 사무총장 후보로는 고려되지 않는다. 가이아나 출신인 폴라드는 1989년 유엔에 합류했다.",
+      "background_ko": "유엔 사무총장은 유엔을 대표하는 최고 책임자로, 안전보장이사회가 추천하고 193개 회원국이 모인 총회가 임명해요. 현재 사무총장은 포르투갈 출신의 안토니우 구테흐스예요. 후임자 선출이 늦어지면 공백을 막기 위해 임시로 일할 사람이 필요해요.",
+      "vocab": [
+        {
+          "en": "adopted a resolution",
+          "ko": "결의안을 채택했다"
+        },
+        {
+          "en": "appoint",
+          "ko": "임명하다"
+        },
+        {
+          "en": "be considered for",
+          "ko": "~의 후보로 고려되다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "recommends",
+          "ko": "추천하다"
+        },
+        {
+          "en": "caretaker",
+          "ko": "임시의, 대행의"
+        },
+        {
+          "en": "Secretary-General",
+          "ko": "사무총장"
+        },
+        {
+          "en": "adopted",
+          "ko": "채택했다"
+        },
+        {
+          "en": "resolution",
+          "ko": "결의안"
+        },
+        {
+          "en": "General Assembly",
+          "ko": "(유엔) 총회"
+        },
+        {
+          "en": "appoint",
+          "ko": "임명하다"
+        },
+        {
+          "en": "considered",
+          "ko": "고려되다"
+        },
+        {
+          "en": "permanent post",
+          "ko": "정식 직위"
+        },
+        {
+          "en": "joined",
+          "ko": "합류했다"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "published": "2026-12-21T12:00:00.000Z",
+      "original_title": "Famine projected in three areas of South Sudan by March",
+      "headline": "UN warns famine likely in three South Sudan areas by March",
+      "headline_ko": "유엔, 3월까지 남수단 세 지역에 기근 가능성 경고",
+      "summary_en": "UN agencies warned that famine is projected in three counties of South Sudan's Jonglei State by the end of March 2027. Conflict and an El Niño-induced dry spell are driving the crisis. The agencies called for more funding and unhindered humanitarian access.",
+      "summary_ko": "유엔 기구들은 2027년 3월 말까지 남수단 종글레이주의 세 개 군에서 기근이 발생할 것으로 예상된다고 경고했다. 분쟁과 엘니뇨로 인한 가뭄이 위기를 일으키고 있다. 기구들은 자금 증액과 방해 없는 인도적 접근을 촉구했다.",
+      "background_ko": "남수단은 2011년 수단에서 독립한 아프리카의 가장 젊은 나라인데, 독립 후 내전과 무력 충돌이 이어져 왔어요. 기근은 식량 부족, 영양실조, 사망률이 모두 일정 기준을 넘는 가장 심각한 굶주림 단계예요. 엘니뇨는 바다 온도 변화로 세계 곳곳의 날씨를 바꾸는 현상이에요.",
+      "vocab": [
+        {
+          "en": "is projected",
+          "ko": "~로 예상되다"
+        },
+        {
+          "en": "driving the crisis",
+          "ko": "위기를 일으키다"
+        },
+        {
+          "en": "called for",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "unhindered",
+          "ko": "방해받지 않는"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "famine",
+          "ko": "기근"
+        },
+        {
+          "en": "warns",
+          "ko": "경고하다"
+        },
+        {
+          "en": "agencies",
+          "ko": "기구"
+        },
+        {
+          "en": "projected",
+          "ko": "예상되는"
+        },
+        {
+          "en": "counties",
+          "ko": "군(행정 구역)"
+        },
+        {
+          "en": "State",
+          "ko": "주"
+        },
+        {
+          "en": "Conflict",
+          "ko": "분쟁"
+        },
+        {
+          "en": "El Niño-induced",
+          "ko": "엘니뇨로 인한"
+        },
+        {
+          "en": "dry spell",
+          "ko": "가뭄 기간"
+        },
+        {
+          "en": "driving",
+          "ko": "초래하다"
+        },
+        {
+          "en": "funding",
+          "ko": "자금"
+        },
+        {
+          "en": "unhindered",
+          "ko": "방해받지 않는"
+        },
+        {
+          "en": "humanitarian access",
+          "ko": "인도적 접근"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2841 (2026)"
+}
