@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+      "published": "2026-12-22T12:00:00.000Z",
+      "original_title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "headline": "Security Council recommends Catherine Pollard as caretaker UN Secretary-General",
+      "headline_ko": "안보리, 캐서린 폴라드를 유엔 임시 사무총장으로 추천",
+      "summary_en": "The UN Security Council has recommended Catherine Pollard, a veteran UN official from Guyana, as caretaker Secretary-General. If the General Assembly appoints her, she will be the first woman to lead the UN. The search for a permanent successor to António Guterres, whose term ends on 31 December, continues.",
+      "summary_ko": "유엔 안전보장이사회가 가이아나 출신의 베테랑 유엔 관리 캐서린 폴라드를 임시 사무총장으로 추천했다. 총회가 그를 임명하면 유엔을 이끄는 첫 여성이 된다. 12월 31일 임기가 끝나는 안토니우 구테흐스의 정식 후임자 선출 절차는 계속 진행 중이다.",
+      "background_ko": "유엔 사무총장은 유엔의 일상 업무를 총괄하는 최고 책임자예요. 보통 안전보장이사회가 후보를 추천하고 193개 회원국이 모인 총회가 임명하는 방식이에요. 1945년 유엔이 생긴 뒤로 지금까지 여성 사무총장은 한 번도 없었어요.",
+      "vocab": [
+        {
+          "en": "veteran",
+          "ko": "경험이 많은, 베테랑"
+        },
+        {
+          "en": "caretaker",
+          "ko": "임시의, 대행의"
+        },
+        {
+          "en": "permanent successor",
+          "ko": "정식 후임자"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "recommends",
+          "ko": "추천하다"
+        },
+        {
+          "en": "caretaker",
+          "ko": "임시, 대행"
+        },
+        {
+          "en": "Secretary-General",
+          "ko": "사무총장"
+        },
+        {
+          "en": "veteran",
+          "ko": "노련한, 경험 많은"
+        },
+        {
+          "en": "official",
+          "ko": "관리, 공무원"
+        },
+        {
+          "en": "General Assembly",
+          "ko": "유엔 총회"
+        },
+        {
+          "en": "appoints",
+          "ko": "임명하다"
+        },
+        {
+          "en": "permanent",
+          "ko": "정식의, 영구적인"
+        },
+        {
+          "en": "successor",
+          "ko": "후임자"
+        },
+        {
+          "en": "term",
+          "ko": "임기"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "published": "2026-12-22T12:00:00.000Z",
+      "original_title": "As super El Niño peaks, impact will last through 2027",
+      "headline": "Super El Niño nears its peak, with effects lasting into 2027",
+      "headline_ko": "슈퍼 엘니뇨 정점 임박, 영향은 2027년까지 지속",
+      "summary_en": "The World Meteorological Organization says the super El Niño is nearing its peak and should weaken in early 2027, but its effects will last through the year. November was the hottest month ever recorded, and millions remain exposed to droughts, floods, water shortages and extreme heat.",
+      "summary_ko": "세계기상기구는 슈퍼 엘니뇨가 정점에 가까워지고 있으며 2027년 초에 약해지겠지만 그 영향은 한 해 내내 이어질 것이라고 밝혔다. 11월은 관측 사상 가장 더운 달이었으며, 수백만 명이 가뭄, 홍수, 물 부족, 극한 더위에 노출되어 있다.",
+      "background_ko": "엘니뇨는 태평양 적도 부근 바닷물 온도가 평소보다 높아지는 현상이에요. 이게 생기면 전 세계 날씨 패턴이 바뀌어 어떤 곳은 가뭄, 어떤 곳은 홍수가 나요. 세계기상기구(WMO)는 날씨와 기후를 다루는 유엔 전문기구예요.",
+      "vocab": [
+        {
+          "en": "nearing its peak",
+          "ko": "정점에 가까워지는"
+        },
+        {
+          "en": "remain exposed to",
+          "ko": "~에 계속 노출되어 있다"
+        },
+        {
+          "en": "water shortages",
+          "ko": "물 부족"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Super El Niño",
+          "ko": "슈퍼 엘니뇨(매우 강한 엘니뇨)"
+        },
+        {
+          "en": "nears",
+          "ko": "가까워지다"
+        },
+        {
+          "en": "peak",
+          "ko": "정점, 절정"
+        },
+        {
+          "en": "effects",
+          "ko": "영향"
+        },
+        {
+          "en": "World Meteorological Organization",
+          "ko": "세계기상기구"
+        },
+        {
+          "en": "weaken",
+          "ko": "약해지다"
+        },
+        {
+          "en": "recorded",
+          "ko": "기록된"
+        },
+        {
+          "en": "exposed to",
+          "ko": "~에 노출된"
+        },
+        {
+          "en": "droughts",
+          "ko": "가뭄"
+        },
+        {
+          "en": "floods",
+          "ko": "홍수"
+        },
+        {
+          "en": "water shortages",
+          "ko": "물 부족"
+        },
+        {
+          "en": "extreme heat",
+          "ko": "극한 더위, 폭염"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}

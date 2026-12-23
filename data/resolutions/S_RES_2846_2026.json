@@ -1,0 +1,64 @@
+{
+  "symbol": "S/RES/2846 (2026)",
+  "adopted": "2026-12-21",
+  "title": "Resolution 2846 (2026)",
+  "subtitle": "",
+  "pdf_url": "https://digitallibrary.un.org/record/4137076/files/S_RES_2846_%282026%29-EN.pdf",
+  "record_url": "https://digitallibrary.un.org/record/4137076",
+  "body": "Security Council",
+  "opening": "The Security Council,",
+  "topic_en": "Recommendation for the appointment of the UN Secretary-General",
+  "topic_ko": "유엔 사무총장 임명 추천",
+  "background_ko": "유엔 사무총장은 유엔 사무국을 이끄는 최고 행정책임자로, 임기는 5년이에요. 유엔 헌장에 따라 안전보장이사회가 후보를 한 명 골라 총회에 추천하고, 총회가 이를 받아 임명하는 방식이에요. 그래서 안보리는 새 사무총장을 뽑을 때마다 이런 짧은 추천 결의를 채택한답니다.",
+  "paragraphs": [
+    {
+      "lead": "Having considered",
+      "en": "Having considered the question of the recommendation for the appointment of the Secretary-General of the United Nations,",
+      "ko": "국제연합 사무총장 임명 추천 문제를 심의하고,"
+    }
+  ],
+  "vocab": [
+    {
+      "en": "Having considered",
+      "ko": "심의하고"
+    },
+    {
+      "en": "the question of",
+      "ko": "~ 문제"
+    },
+    {
+      "en": "the recommendation for the appointment of",
+      "ko": "~의 임명 추천"
+    },
+    {
+      "en": "Secretary-General of the United Nations",
+      "ko": "국제연합 사무총장"
+    }
+  ],
+  "glossary": [
+    {
+      "en": "considered",
+      "ko": "심의하다, 검토하다"
+    },
+    {
+      "en": "question",
+      "ko": "문제, 안건"
+    },
+    {
+      "en": "recommendation",
+      "ko": "추천, 권고"
+    },
+    {
+      "en": "appointment",
+      "ko": "임명"
+    },
+    {
+      "en": "Secretary-General",
+      "ko": "사무총장"
+    },
+    {
+      "en": "United Nations",
+      "ko": "국제연합(유엔)"
+    }
+  ]
+}
