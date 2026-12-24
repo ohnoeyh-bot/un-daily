@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-24",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "published": "2026-12-23T23:36:16.000Z",
+      "original_title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "headline": "Catherine Pollard becomes interim UN chief as successor talks stall",
+      "headline_ko": "후임 선출 난항 속 캐서린 폴라드, 임시 유엔 사무총장 취임",
+      "summary_en": "The UN General Assembly unanimously approved Catherine Pollard, a senior UN official from Guyana, to lead the organisation from January 1 until February 28. The Security Council remains deadlocked over a permanent successor to Antonio Guterres. Pollard will be the first woman to lead the UN.",
+      "summary_ko": "유엔 총회는 가이아나 출신 유엔 고위 관리인 캐서린 폴라드가 1월 1일부터 2월 28일까지 유엔을 이끌도록 만장일치로 승인했다. 안전보장이사회는 안토니우 구테흐스의 정식 후임자를 두고 여전히 교착 상태다. 폴라드는 유엔을 이끄는 첫 여성이 된다.",
+      "background_ko": "유엔 사무총장은 유엔의 행정을 총괄하는 최고 책임자예요. 안전보장이사회가 후보를 추천하면 총회가 임명하는데, 미국·중국·러시아·영국·프랑스 5개 상임이사국은 거부권이 있어서 한 나라라도 반대하면 선출이 어려워요.",
+      "vocab": [
+        {
+          "en": "unanimously",
+          "ko": "만장일치로"
+        },
+        {
+          "en": "deadlocked",
+          "ko": "교착 상태인"
+        },
+        {
+          "en": "successor",
+          "ko": "후임자"
+        },
+        {
+          "en": "senior official",
+          "ko": "고위 관리"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "interim",
+          "ko": "임시의"
+        },
+        {
+          "en": "successor",
+          "ko": "후임자"
+        },
+        {
+          "en": "stall",
+          "ko": "교착되다, 멈추다"
+        },
+        {
+          "en": "General Assembly",
+          "ko": "(유엔) 총회"
+        },
+        {
+          "en": "unanimously",
+          "ko": "만장일치로"
+        },
+        {
+          "en": "approved",
+          "ko": "승인했다"
+        },
+        {
+          "en": "senior UN official",
+          "ko": "유엔 고위 관리"
+        },
+        {
+          "en": "organisation",
+          "ko": "기구, 조직"
+        },
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "remains deadlocked",
+          "ko": "교착 상태가 계속되다"
+        },
+        {
+          "en": "permanent",
+          "ko": "정식의, 영구적인"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published": "2026-12-24T00:30:20.000Z",
+      "original_title": "US and China extend trade truce by 6 months, Trump administration says",
+      "headline": "US says it and China extended trade truce by six months",
+      "headline_ko": "미국 \"중국과 무역 휴전 6개월 연장\"",
+      "summary_en": "The Trump administration announced that the US and China agreed to extend their trade truce to July 10, 2027. The deal had been due to expire on January 10. China has yet to confirm the extension, as the two countries remain at loggerheads over technology and trade, including advanced chip exports.",
+      "summary_ko": "트럼프 행정부는 미국과 중국이 무역 휴전을 2027년 7월 10일까지 연장하기로 합의했다고 발표했다. 이 합의는 원래 1월 10일 만료될 예정이었다. 중국은 아직 연장을 확인하지 않았으며, 양국은 첨단 반도체 수출을 포함한 기술·무역 문제로 여전히 대립하고 있다.",
+      "background_ko": "미국과 중국은 세계 1, 2위 경제 대국으로, 서로 높은 관세를 매기며 '무역 전쟁'을 벌여 왔어요. 관세는 수입품에 붙이는 세금이라 오르면 물가와 세계 경제에 큰 영향을 줘요. 특히 AI에 쓰이는 첨단 반도체는 양국 경쟁의 핵심이에요.",
+      "vocab": [
+        {
+          "en": "truce",
+          "ko": "휴전"
+        },
+        {
+          "en": "due to expire",
+          "ko": "만료될 예정인"
+        },
+        {
+          "en": "at loggerheads",
+          "ko": "대립하는"
+        },
+        {
+          "en": "has yet to",
+          "ko": "아직 ~하지 않았다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "extended",
+          "ko": "연장했다"
+        },
+        {
+          "en": "trade truce",
+          "ko": "무역 휴전"
+        },
+        {
+          "en": "administration",
+          "ko": "행정부"
+        },
+        {
+          "en": "announced",
+          "ko": "발표했다"
+        },
+        {
+          "en": "extend",
+          "ko": "연장하다"
+        },
+        {
+          "en": "deal",
+          "ko": "합의"
+        },
+        {
+          "en": "due to expire",
+          "ko": "만료될 예정인"
+        },
+        {
+          "en": "has yet to confirm",
+          "ko": "아직 확인하지 않았다"
+        },
+        {
+          "en": "extension",
+          "ko": "연장"
+        },
+        {
+          "en": "at loggerheads",
+          "ko": "대립하는"
+        },
+        {
+          "en": "advanced chip",
+          "ko": "첨단 반도체"
+        },
+        {
+          "en": "exports",
+          "ko": "수출"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}
