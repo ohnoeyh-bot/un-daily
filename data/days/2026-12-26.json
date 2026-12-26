@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-26",
+  "news": [
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T04:59:12.000Z",
+      "original_title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "headline": "Russian strikes cut water across Kyiv after Christmas ceasefire ends",
+      "headline_ko": "크리스마스 휴전 종료 후 러시아 공습으로 키이우 곳곳 단수",
+      "summary_en": "At least 11 people were injured in an overnight Russian ballistic missile attack on Kyiv, just after a two-day Christmas ceasefire expired. Mayor Vitali Klitschko said an infrastructure facility was hit, leaving the entire east bank of the Dnipro River without water. Both sides had accused each other of violating the US-brokered truce.",
+      "summary_ko": "이틀간의 크리스마스 휴전이 끝난 직후 러시아가 밤사이 키이우에 탄도미사일 공격을 가해 최소 11명이 다쳤다. 비탈리 클리치코 시장은 기반 시설 한 곳이 피격되어 드니프로강 동쪽 전역에 물 공급이 끊겼다고 밝혔다. 양측은 미국이 중재한 휴전을 서로 위반했다고 비난해 왔다.",
+      "background_ko": "러시아는 2022년 2월 우크라이나를 전면 침공했고, 그 뒤로 전쟁이 계속되고 있어요. 러시아는 전기나 물 같은 기반 시설을 자주 공격해서 겨울철 시민들의 생활을 특히 힘들게 만들어 왔어요. 키이우는 우크라이나의 수도로, 드니프로강이 도시를 동서로 나누고 있어요.",
+      "vocab": [
+        {
+          "en": "expired",
+          "ko": "만료되었다"
+        },
+        {
+          "en": "infrastructure facility",
+          "ko": "기반 시설"
+        },
+        {
+          "en": "accused each other of",
+          "ko": "서로 ~했다고 비난했다"
+        },
+        {
+          "en": "US-brokered",
+          "ko": "미국이 중재한"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "strikes",
+          "ko": "공습"
+        },
+        {
+          "en": "ceasefire",
+          "ko": "휴전"
+        },
+        {
+          "en": "overnight",
+          "ko": "밤사이의"
+        },
+        {
+          "en": "ballistic missile",
+          "ko": "탄도미사일"
+        },
+        {
+          "en": "expired",
+          "ko": "만료되었다"
+        },
+        {
+          "en": "infrastructure facility",
+          "ko": "기반 시설"
+        },
+        {
+          "en": "east bank",
+          "ko": "동쪽 강변"
+        },
+        {
+          "en": "accused",
+          "ko": "비난했다"
+        },
+        {
+          "en": "violating",
+          "ko": "위반하는 것"
+        },
+        {
+          "en": "US-brokered",
+          "ko": "미국이 중재한"
+        },
+        {
+          "en": "truce",
+          "ko": "휴전"
+        },
+        {
+          "en": "injured",
+          "ko": "부상당한"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20.000Z",
+      "original_title": "China warns of global economic chaos over US chip law",
+      "headline": "China warns US chip export law will cause global supply chaos",
+      "headline_ko": "중국, 미국 반도체 수출법이 세계 공급망 혼란 초래할 것이라 경고",
+      "summary_en": "China warned that new US controls on chip exports would cause \"massive disruption and chaos\" in global supply chains and promised resolute countermeasures. President Trump said he would sign the law, which Congress has passed, while admitting it could likely cause a large-scale trade war. The EU, Japan and US firms have also criticised the controls.",
+      "summary_ko": "중국은 미국의 새로운 반도체 수출 통제가 세계 공급망에 \"대규모 혼란\"을 일으킬 것이라고 경고하며 단호한 대응 조치를 예고했다. 트럼프 대통령은 의회를 통과한 이 법에 서명하겠다고 밝히면서도, 대규모 무역 전쟁을 일으킬 가능성이 크다고 인정했다. EU와 일본, 미국 기업들도 이 통제를 비판했다.",
+      "background_ko": "반도체는 스마트폰부터 인공지능(AI)까지 거의 모든 첨단 기술에 들어가는 핵심 부품이에요. 미국과 중국은 AI 같은 첨단 기술 주도권을 두고 경쟁하고 있고, 미국은 중국 군사력 강화를 우려해 최첨단 반도체 수출을 막아 왔어요. 두 나라는 세계 1, 2위 경제 대국이라 갈등이 커지면 세계 경제 전체가 영향을 받아요.",
+      "vocab": [
+        {
+          "en": "supply chains",
+          "ko": "공급망"
+        },
+        {
+          "en": "resolute countermeasures",
+          "ko": "단호한 대응 조치"
+        },
+        {
+          "en": "trade war",
+          "ko": "무역 전쟁"
+        },
+        {
+          "en": "criticised",
+          "ko": "비판했다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "chip",
+          "ko": "반도체 칩"
+        },
+        {
+          "en": "chaos",
+          "ko": "혼란"
+        },
+        {
+          "en": "controls",
+          "ko": "통제, 규제"
+        },
+        {
+          "en": "exports",
+          "ko": "수출"
+        },
+        {
+          "en": "massive",
+          "ko": "대규모의"
+        },
+        {
+          "en": "disruption",
+          "ko": "혼란, 차질"
+        },
+        {
+          "en": "supply chains",
+          "ko": "공급망"
+        },
+        {
+          "en": "resolute",
+          "ko": "단호한"
+        },
+        {
+          "en": "countermeasures",
+          "ko": "대응 조치"
+        },
+        {
+          "en": "Congress",
+          "ko": "미국 의회"
+        },
+        {
+          "en": "admitting",
+          "ko": "인정하면서"
+        },
+        {
+          "en": "large-scale",
+          "ko": "대규모의"
+        },
+        {
+          "en": "trade war",
+          "ko": "무역 전쟁"
+        },
+        {
+          "en": "firms",
+          "ko": "기업들"
+        },
+        {
+          "en": "criticised",
+          "ko": "비판했다"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}
