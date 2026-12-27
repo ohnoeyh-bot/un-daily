@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-27",
+  "news": [
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T05:17:18.000Z",
+      "original_title": "Hezbollah's top military commander killed in Israeli air strike",
+      "headline": "Israeli air strike kills Hezbollah's top military commander near Beirut",
+      "headline_ko": "이스라엘 공습으로 베이루트 인근에서 헤즈볼라 최고 군사령관 사망",
+      "summary_en": "Israel killed Bilal Abu Issa, Hezbollah's chief of staff, in an air strike south of Beirut, and Hezbollah confirmed his death. It is Israel's most significant attack on the group since Gadi Eisenkot became prime minister this month. Israel also killed Hamas West Bank leader Shakib al-Awiwi near Gaza City.",
+      "summary_ko": "이스라엘은 베이루트 남쪽에서 공습을 가해 헤즈볼라의 참모총장 빌랄 아부 이사를 살해했으며, 헤즈볼라도 그의 사망을 확인했다. 이는 이번 달 가디 아이젠코트가 총리에 취임한 이후 이스라엘이 이 단체에 가한 가장 중대한 공격이다. 이스라엘은 또한 가자시티 인근에서 하마스 서안지구 지도자 샤키브 알아위위도 살해했다.",
+      "background_ko": "헤즈볼라는 레바논에 기반을 둔 시아파 이슬람 무장단체이자 정당으로, 이란의 지원을 받아요. 이스라엘과는 오랫동안 적대 관계여서 국경 지역에서 여러 차례 전쟁과 충돌을 벌여 왔어요. 하마스는 가자지구를 통치해 온 팔레스타인 무장단체로, 역시 이스라엘과 계속 싸워 왔어요.",
+      "vocab": [
+        {
+          "en": "air strike",
+          "ko": "공습"
+        },
+        {
+          "en": "confirmed",
+          "ko": "확인했다"
+        },
+        {
+          "en": "significant",
+          "ko": "중대한"
+        },
+        {
+          "en": "chief of staff",
+          "ko": "참모총장"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "air strike",
+          "ko": "공습"
+        },
+        {
+          "en": "commander",
+          "ko": "사령관"
+        },
+        {
+          "en": "chief of staff",
+          "ko": "참모총장"
+        },
+        {
+          "en": "confirmed",
+          "ko": "확인했다"
+        },
+        {
+          "en": "significant",
+          "ko": "중대한"
+        },
+        {
+          "en": "prime minister",
+          "ko": "총리"
+        },
+        {
+          "en": "West Bank",
+          "ko": "요르단강 서안지구"
+        },
+        {
+          "en": "Hezbollah",
+          "ko": "헤즈볼라(레바논 무장단체)"
+        },
+        {
+          "en": "Hamas",
+          "ko": "하마스(팔레스타인 무장단체)"
+        },
+        {
+          "en": "near",
+          "ko": "~근처에서"
+        },
+        {
+          "en": "the group",
+          "ko": "그 단체"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "published": "2026-12-26T21:25:48.000Z",
+      "original_title": "Poland and Finland report new Russian military airspace violations",
+      "headline": "Poland and Finland report new Russian airspace violations",
+      "headline_ko": "폴란드와 핀란드, 러시아의 새로운 영공 침범 보고",
+      "summary_en": "Poland says a Russian drone entered its airspace, likely diverted by Ukrainian signal jamming, while Finland is investigating a suspected violation by a Russian military plane. The incidents follow similar ones in recent days, raising concerns that Russia's war in Ukraine could spread to NATO countries.",
+      "summary_ko": "폴란드는 러시아 드론이 자국 영공에 들어왔으며 우크라이나의 전파 교란으로 경로가 바뀌었을 가능성이 크다고 밝혔고, 핀란드는 러시아 군용기의 영공 침범 의심 사례를 조사하고 있다. 이번 사건들은 최근 며칠간 이어진 비슷한 사건들에 뒤따른 것으로, 러시아의 우크라이나 전쟁이 나토 회원국으로 번질 수 있다는 우려를 키우고 있다.",
+      "background_ko": "러시아는 2022년 우크라이나를 전면 침공했고, 전쟁이 계속되고 있어요. 나토(NATO)는 미국과 유럽 국가들의 군사동맹으로, 한 회원국이 공격받으면 모두에 대한 공격으로 보는 원칙이 있어요. 폴란드와 핀란드는 모두 러시아와 국경을 맞댄 나토 회원국이라 이런 사건에 특히 민감해요.",
+      "vocab": [
+        {
+          "en": "airspace",
+          "ko": "영공"
+        },
+        {
+          "en": "diverted",
+          "ko": "경로가 바뀐"
+        },
+        {
+          "en": "suspected violation",
+          "ko": "침범 의심 사례"
+        },
+        {
+          "en": "raising concerns",
+          "ko": "우려를 키우는"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "report",
+          "ko": "보고하다"
+        },
+        {
+          "en": "airspace violations",
+          "ko": "영공 침범"
+        },
+        {
+          "en": "drone",
+          "ko": "드론, 무인기"
+        },
+        {
+          "en": "airspace",
+          "ko": "영공"
+        },
+        {
+          "en": "likely",
+          "ko": "아마도"
+        },
+        {
+          "en": "diverted",
+          "ko": "경로가 바뀐"
+        },
+        {
+          "en": "signal jamming",
+          "ko": "전파 교란"
+        },
+        {
+          "en": "investigating",
+          "ko": "조사하는"
+        },
+        {
+          "en": "suspected violation",
+          "ko": "침범 의심 사례"
+        },
+        {
+          "en": "military plane",
+          "ko": "군용기"
+        },
+        {
+          "en": "incidents",
+          "ko": "사건"
+        },
+        {
+          "en": "raising concerns",
+          "ko": "우려를 키우는"
+        },
+        {
+          "en": "spread",
+          "ko": "번지다, 확산되다"
+        },
+        {
+          "en": "NATO",
+          "ko": "북대서양조약기구"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}
