@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-29",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "published": "2026-12-28T12:00:00.000Z",
+      "original_title": "US military attack on Cuba violates international law says UN chief",
+      "headline": "UN chief says US military attack on Cuba breaks international law",
+      "headline_ko": "유엔 사무총장 \"미국의 쿠바 군사 공격은 국제법 위반\"",
+      "summary_en": "UN Secretary-General António Guterres condemned a US airstrike on a military facility and naval shipyard in Havana as a violation of international law. President Trump claimed Cuba was secretly developing weapons, which Cuba denied. Cuba has cut diplomatic ties with the US, and Guterres urged restraint and dialogue.",
+      "summary_ko": "안토니우 구테흐스 유엔 사무총장은 아바나의 군사시설과 해군 조선소에 대한 미국의 공습을 국제법 위반이라고 규탄했다. 트럼프 대통령은 쿠바가 몰래 무기를 개발하고 있었다고 주장했지만 쿠바는 이를 부인했다. 쿠바는 미국과 외교 관계를 단절했으며, 구테흐스 총장은 자제와 대화를 촉구했다.",
+      "background_ko": "쿠바는 미국 플로리다 바로 남쪽에 있는 공산주의 섬나라예요. 미국은 60년 넘게 쿠바에 경제 봉쇄(금수 조치)를 해 왔고, 두 나라는 냉전 시절부터 사이가 매우 나빴어요. 유엔 헌장은 다른 나라에 대한 무력 사용을 원칙적으로 금지하고 있어요.",
+      "vocab": [
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "violation",
+          "ko": "위반"
+        },
+        {
+          "en": "cut diplomatic ties",
+          "ko": "외교 관계를 단절하다"
+        },
+        {
+          "en": "restraint",
+          "ko": "자제"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "international law",
+          "ko": "국제법"
+        },
+        {
+          "en": "Secretary-General",
+          "ko": "사무총장"
+        },
+        {
+          "en": "condemned",
+          "ko": "규탄했다"
+        },
+        {
+          "en": "airstrike",
+          "ko": "공습"
+        },
+        {
+          "en": "military facility",
+          "ko": "군사 시설"
+        },
+        {
+          "en": "naval shipyard",
+          "ko": "해군 조선소"
+        },
+        {
+          "en": "violation",
+          "ko": "위반"
+        },
+        {
+          "en": "claimed",
+          "ko": "주장했다"
+        },
+        {
+          "en": "secretly",
+          "ko": "몰래, 비밀리에"
+        },
+        {
+          "en": "denied",
+          "ko": "부인했다"
+        },
+        {
+          "en": "cut diplomatic ties",
+          "ko": "외교 관계를 끊다"
+        },
+        {
+          "en": "urged",
+          "ko": "촉구했다"
+        },
+        {
+          "en": "restraint",
+          "ko": "자제"
+        },
+        {
+          "en": "dialogue",
+          "ko": "대화"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "published": "2026-12-29T02:11:39.000Z",
+      "original_title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "headline": "Thousands flee fighting in eastern Sudan as tensions with Ethiopia grow",
+      "headline_ko": "수단 동부 교전으로 수천 명 피란…에티오피아와 긴장 고조",
+      "summary_en": "Thousands of people have fled clashes between Sudan's army and the paramilitary RSF in Gadarif state, near the Ethiopian border. Sudan declared Ethiopia an \"aggressor state\", accusing it of backing the RSF, which Ethiopia denies. UN chief Guterres called for an immediate end to hostilities, warning of devastating consequences for civilians.",
+      "summary_ko": "에티오피아 국경 인근 가다리프주에서 수단 군과 준군사조직 RSF 간 교전이 벌어지면서 수천 명이 피란했다. 수단은 에티오피아가 RSF를 지원한다며 에티오피아를 '침략 국가'로 선언했지만, 에티오피아는 이를 부인하고 있다. 구테흐스 유엔 사무총장은 민간인에게 파괴적인 결과가 올 수 있다고 경고하며 즉각적인 적대 행위 중단을 촉구했다.",
+      "background_ko": "수단에서는 2023년부터 정부군과 신속지원군(RSF)이라는 준군사조직이 나라를 장악하려고 내전을 벌이고 있어요. 이 전쟁으로 수많은 사람이 집을 잃어 세계 최악의 인도주의 위기 중 하나로 꼽혀요. 에티오피아는 수단 동쪽 이웃 나라로, 두 나라는 국경 지역 문제로 오래 갈등해 왔어요.",
+      "vocab": [
+        {
+          "en": "paramilitary",
+          "ko": "준군사적인"
+        },
+        {
+          "en": "backing",
+          "ko": "지원하는 것"
+        },
+        {
+          "en": "hostilities",
+          "ko": "적대 행위, 교전"
+        },
+        {
+          "en": "devastating consequences",
+          "ko": "파괴적인 결과"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "flee",
+          "ko": "피란하다, 달아나다"
+        },
+        {
+          "en": "fled",
+          "ko": "피란했다"
+        },
+        {
+          "en": "tensions",
+          "ko": "긴장"
+        },
+        {
+          "en": "clashes",
+          "ko": "충돌, 교전"
+        },
+        {
+          "en": "paramilitary",
+          "ko": "준군사적인"
+        },
+        {
+          "en": "border",
+          "ko": "국경"
+        },
+        {
+          "en": "declared",
+          "ko": "선언했다"
+        },
+        {
+          "en": "aggressor state",
+          "ko": "침략 국가"
+        },
+        {
+          "en": "accusing",
+          "ko": "비난하며, 혐의를 제기하며"
+        },
+        {
+          "en": "backing",
+          "ko": "지원하는 것"
+        },
+        {
+          "en": "denies",
+          "ko": "부인하다"
+        },
+        {
+          "en": "immediate",
+          "ko": "즉각적인"
+        },
+        {
+          "en": "hostilities",
+          "ko": "적대 행위"
+        },
+        {
+          "en": "devastating consequences",
+          "ko": "파괴적인 결과"
+        },
+        {
+          "en": "civilians",
+          "ko": "민간인"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}
