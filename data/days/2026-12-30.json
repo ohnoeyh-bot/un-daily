@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-30",
+  "news": [
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "published": "2026-12-29T12:00:00.000Z",
+      "original_title": "Security Council LIVE: US attack on Cuba",
+      "headline": "UN Security Council holds emergency debate on US missile attack on Cuba",
+      "headline_ko": "유엔 안보리, 미국의 쿠바 미사일 공격 관련 긴급 토의 개최",
+      "summary_en": "The UN Security Council held an emergency debate on Tuesday about a missile attack by the United States on Cuba. UN Secretary-General António Guterres told the Council that the \"force of law must prevail over the law of force.\"",
+      "summary_ko": "유엔 안전보장이사회는 화요일 미국의 쿠바 미사일 공격에 관한 긴급 토의를 열었다. 안토니우 구테흐스 유엔 사무총장은 안보리에서 \"법의 힘이 힘의 논리를 이겨야 한다\"고 말했다.",
+      "background_ko": "유엔 안전보장이사회는 국제 평화와 안보를 책임지는 유엔의 핵심 기구로, 미국·중국·러시아·영국·프랑스 5개 상임이사국이 거부권을 가지고 있어요. 미국과 쿠바는 1959년 쿠바 혁명 이후 오랫동안 적대 관계였고, 미국은 수십 년간 쿠바에 경제 제재를 해 왔어요.",
+      "vocab": [
+        {
+          "en": "emergency debate",
+          "ko": "긴급 토의"
+        },
+        {
+          "en": "prevail over",
+          "ko": "~을 이기다, ~보다 우세하다"
+        },
+        {
+          "en": "force of law",
+          "ko": "법의 힘"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Security Council",
+          "ko": "안전보장이사회"
+        },
+        {
+          "en": "emergency",
+          "ko": "긴급"
+        },
+        {
+          "en": "debate",
+          "ko": "토의, 토론"
+        },
+        {
+          "en": "missile attack",
+          "ko": "미사일 공격"
+        },
+        {
+          "en": "Secretary-General",
+          "ko": "사무총장"
+        },
+        {
+          "en": "force of law",
+          "ko": "법의 힘"
+        },
+        {
+          "en": "prevail over",
+          "ko": "~을 이기다"
+        },
+        {
+          "en": "law of force",
+          "ko": "힘의 논리"
+        },
+        {
+          "en": "held",
+          "ko": "열었다, 개최했다"
+        }
+      ]
+    },
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:22:35.000Z",
+      "original_title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "headline": "UN warns of rising fighting on Sudan's border with Ethiopia",
+      "headline_ko": "유엔, 수단-에티오피아 국경 지역 교전 격화에 경고",
+      "summary_en": "The UN has raised alarm over escalating fighting in Sudan's Gedaref state, where thousands of civilians are fleeing. Sudan's army says it is fighting RSF paramilitaries crossing from Ethiopia, which Sudan accuses of supporting them. Ethiopia denies the allegations, while the UN warns of a wider regional conflict.",
+      "summary_ko": "유엔은 수천 명의 민간인이 피란하고 있는 수단 가다리프 주의 교전 격화에 우려를 표했다. 수단군은 에티오피아에서 넘어온 RSF 준군사조직과 싸우고 있다며 에티오피아가 이들을 지원한다고 비난했다. 에티오피아는 이를 부인했으며, 유엔은 더 넓은 지역 분쟁으로 번질 수 있다고 경고했다.",
+      "background_ko": "수단에서는 2023년 4월부터 정부군과 준군사조직 신속지원군(RSF)이 권력을 두고 내전을 벌이고 있어요. 이 전쟁으로 수많은 사람이 죽거나 집을 잃어 세계 최대 인도주의 위기 중 하나가 됐어요. 에티오피아는 수단의 동쪽 이웃 나라로, 두 나라 사이에는 국경 문제 등으로 오랜 긴장이 있어 왔어요.",
+      "vocab": [
+        {
+          "en": "raise alarm",
+          "ko": "경종을 울리다, 우려를 표하다"
+        },
+        {
+          "en": "escalating",
+          "ko": "격화되는"
+        },
+        {
+          "en": "allegations",
+          "ko": "혐의, 주장"
+        },
+        {
+          "en": "accuses of",
+          "ko": "~했다고 비난하다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "warns",
+          "ko": "경고하다"
+        },
+        {
+          "en": "border",
+          "ko": "국경"
+        },
+        {
+          "en": "raised alarm",
+          "ko": "우려를 표했다"
+        },
+        {
+          "en": "escalating",
+          "ko": "격화되는"
+        },
+        {
+          "en": "civilians",
+          "ko": "민간인"
+        },
+        {
+          "en": "fleeing",
+          "ko": "피란하는, 도망치는"
+        },
+        {
+          "en": "army",
+          "ko": "군대"
+        },
+        {
+          "en": "paramilitaries",
+          "ko": "준군사조직원"
+        },
+        {
+          "en": "crossing",
+          "ko": "넘어오는"
+        },
+        {
+          "en": "accuses",
+          "ko": "비난하다"
+        },
+        {
+          "en": "denies",
+          "ko": "부인하다"
+        },
+        {
+          "en": "allegations",
+          "ko": "혐의, 주장"
+        },
+        {
+          "en": "regional conflict",
+          "ko": "지역 분쟁"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2846 (2026)"
+}
