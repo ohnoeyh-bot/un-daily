@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-01",
+  "news": [
+    {
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:33:17.000Z",
+      "original_title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "headline": "Iran says it is ready as Trump reportedly considers new strikes",
+      "headline_ko": "트럼프의 새 공습 검토 보도 속 이란 \"대비 완료\" 경고",
+      "summary_en": "Iran's foreign minister said its forces are \"locked and loaded\" after US media reported President Trump met advisers to discuss resuming major strikes on Iran. Oil prices jumped more than 6% on the reports. A preliminary deal to end the war collapsed in June, and Trump has not made a final decision.",
+      "summary_ko": "미국 언론이 트럼프 대통령이 이란에 대한 대규모 공습 재개를 논의하기 위해 참모들과 만났다고 보도하자, 이란 외무장관은 자국 군이 \"만반의 준비가 되어 있다\"고 말했다. 이 보도로 유가는 6% 넘게 급등했다. 전쟁을 끝내기 위한 예비 합의는 6월에 무산됐으며, 트럼프는 아직 최종 결정을 내리지 않았다.",
+      "background_ko": "호르무즈 해협은 페르시아만의 석유와 가스가 세계로 나가는 좁은 바닷길이라, 이곳이 막히면 국제 유가가 크게 흔들려요. 미국과 이란은 이란 핵 프로그램과 제재 문제로 오랫동안 갈등해 온 사이예요. 브렌트유는 국제 유가의 대표적인 기준 가격이에요.",
+      "vocab": [
+        {
+          "en": "locked and loaded",
+          "ko": "만반의 준비가 된"
+        },
+        {
+          "en": "resuming",
+          "ko": "재개하는 것"
+        },
+        {
+          "en": "preliminary deal",
+          "ko": "예비 합의"
+        },
+        {
+          "en": "collapsed",
+          "ko": "무산되다, 붕괴되다"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "reportedly",
+          "ko": "보도에 따르면"
+        },
+        {
+          "en": "considers",
+          "ko": "검토하다"
+        },
+        {
+          "en": "strikes",
+          "ko": "공습"
+        },
+        {
+          "en": "foreign minister",
+          "ko": "외무장관"
+        },
+        {
+          "en": "locked and loaded",
+          "ko": "만반의 준비가 된"
+        },
+        {
+          "en": "advisers",
+          "ko": "참모, 고문"
+        },
+        {
+          "en": "resuming",
+          "ko": "재개하는 것"
+        },
+        {
+          "en": "jumped",
+          "ko": "급등하다"
+        },
+        {
+          "en": "preliminary deal",
+          "ko": "예비 합의"
+        },
+        {
+          "en": "collapsed",
+          "ko": "무산되다"
+        },
+        {
+          "en": "final decision",
+          "ko": "최종 결정"
+        }
+      ]
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "published": "2026-12-31T12:00:00.000Z",
+      "original_title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "headline": "UN General Assembly adopts reduced $3.39 billion budget for 2027",
+      "headline_ko": "유엔 총회, 삭감된 2027년 예산 33억 9천만 달러 채택",
+      "summary_en": "After gruelling negotiations, the UN General Assembly adopted a trimmed $3.39 billion budget for 2027. It also approved staff reforms, including a two-year salary freeze for international staff and cuts to some allowances, as part of the UN80 initiative to modernise the Organization and improve efficiency.",
+      "summary_ko": "힘겨운 협상 끝에 유엔 총회는 삭감된 33억 9천만 달러 규모의 2027년 예산을 채택했다. 총회는 또한 기구를 현대화하고 효율성을 높이기 위한 UN80 이니셔티브의 일환으로, 국제 직원의 2년간 급여 동결과 일부 수당 삭감 등 직원 관련 개혁안도 승인했다.",
+      "background_ko": "유엔 총회는 모든 회원국이 한 표씩 가지는 유엔의 핵심 회의 기구예요. 유엔 운영비는 회원국들이 내는 분담금으로 충당되는데, 일부 국가가 제때 내지 않아 재정난이 계속돼 왔어요. 예산 문제는 총회 산하 제5위원회가 담당해요.",
+      "vocab": [
+        {
+          "en": "gruelling negotiations",
+          "ko": "힘겨운 협상"
+        },
+        {
+          "en": "trimmed",
+          "ko": "삭감된"
+        },
+        {
+          "en": "salary freeze",
+          "ko": "급여 동결"
+        },
+        {
+          "en": "allowances",
+          "ko": "수당"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "General Assembly",
+          "ko": "(유엔) 총회"
+        },
+        {
+          "en": "adopts",
+          "ko": "채택하다"
+        },
+        {
+          "en": "reduced",
+          "ko": "축소된"
+        },
+        {
+          "en": "gruelling",
+          "ko": "힘겨운, 고된"
+        },
+        {
+          "en": "negotiations",
+          "ko": "협상"
+        },
+        {
+          "en": "trimmed",
+          "ko": "삭감된"
+        },
+        {
+          "en": "staff reforms",
+          "ko": "직원 관련 개혁"
+        },
+        {
+          "en": "salary freeze",
+          "ko": "급여 동결"
+        },
+        {
+          "en": "allowances",
+          "ko": "수당"
+        },
+        {
+          "en": "initiative",
+          "ko": "계획, 구상"
+        },
+        {
+          "en": "modernise",
+          "ko": "현대화하다"
+        },
+        {
+          "en": "efficiency",
+          "ko": "효율성"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2847 (2026)"
+}
