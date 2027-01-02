@@ -1,0 +1,164 @@
+{
+  "date": "2027-01-02",
+  "news": [
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "published": "2027-01-02T04:35:53.000Z",
+      "original_title": "US and Israel attack Iran again: What we know so far",
+      "headline": "US and Israel launch new joint attack on Iran, Tehran fires back",
+      "headline_ko": "미국과 이스라엘, 이란에 새로운 합동 공격 감행… 이란 반격",
+      "summary_en": "The US and Israel launched a new joint attack on Iran on Saturday, and Tehran responded by firing missiles at Israel and Gulf states. US media reported that Israel tried to assassinate Supreme Leader Mojtaba Khamenei, though his fate is unconfirmed. A senior adviser, Saeed Jalili, was reportedly killed.",
+      "summary_ko": "미국과 이스라엘이 토요일 이란에 새로운 합동 공격을 감행했고, 이란은 이스라엘과 걸프 국가들을 향해 미사일을 발사하며 대응했다. 미국 언론은 이스라엘이 모즈타바 하메네이 최고지도자를 암살하려 했다고 보도했지만, 그의 생사는 확인되지 않았다. 고위 고문 사이드 잘릴리는 사망한 것으로 전해졌다.",
+      "background_ko": "이란은 '최고지도자'가 국가의 최종 권력을 쥐는 이슬람 공화국이에요. 미국·이스라엘은 이란의 핵 개발과 미사일 능력을 큰 위협으로 여겨 오랫동안 갈등해 왔어요. 걸프 국가들에는 미군 기지가 있고, 호르무즈 해협은 세계 석유 운송의 핵심 통로라서 이 지역 전쟁은 전 세계 경제에도 영향을 줘요.",
+      "vocab": [
+        {
+          "en": "launch an attack",
+          "ko": "공격을 개시하다"
+        },
+        {
+          "en": "respond by",
+          "ko": "~함으로써 대응하다"
+        },
+        {
+          "en": "assassinate",
+          "ko": "암살하다"
+        },
+        {
+          "en": "unconfirmed",
+          "ko": "확인되지 않은"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "joint attack",
+          "ko": "합동 공격"
+        },
+        {
+          "en": "launch",
+          "ko": "개시하다"
+        },
+        {
+          "en": "fires back",
+          "ko": "반격하다"
+        },
+        {
+          "en": "responded",
+          "ko": "대응했다"
+        },
+        {
+          "en": "firing missiles",
+          "ko": "미사일을 발사하는"
+        },
+        {
+          "en": "Gulf states",
+          "ko": "걸프 국가들"
+        },
+        {
+          "en": "assassinate",
+          "ko": "암살하다"
+        },
+        {
+          "en": "Supreme Leader",
+          "ko": "최고지도자"
+        },
+        {
+          "en": "fate",
+          "ko": "운명, 생사"
+        },
+        {
+          "en": "unconfirmed",
+          "ko": "확인되지 않은"
+        },
+        {
+          "en": "senior adviser",
+          "ko": "고위 고문"
+        },
+        {
+          "en": "reportedly",
+          "ko": "전해진 바에 따르면"
+        }
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "published": "2027-01-01T20:18:34.000Z",
+      "original_title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "headline": "UN peacekeepers start leaving Lebanon after their mission ends",
+      "headline_ko": "유엔 평화유지군, 임무 종료 후 레바논 철수 시작",
+      "summary_en": "UNIFIL, the UN force that has acted as a buffer between Israel and Lebanon since 1978, has begun a phased withdrawal after its mandate ended. The pull-out will be completed by the end of 2027. Meanwhile, Israeli attacks on southern Lebanon have continued despite a ceasefire agreement.",
+      "summary_ko": "1978년부터 이스라엘과 레바논 사이의 완충 역할을 해 온 유엔군 UNIFIL이 임무 기간이 끝난 뒤 단계적 철수를 시작했다. 철수는 2027년 말까지 완료될 예정이다. 한편 휴전 합의에도 불구하고 이스라엘의 레바논 남부 공격은 계속되고 있다.",
+      "background_ko": "UNIFIL은 '유엔 레바논 임시군'으로, 여러 나라 군인이 모여 레바논 남부에서 평화를 지키는 유엔 평화유지군이에요. 이스라엘과 레바논은 국경 문제와 무장단체 헤즈볼라 때문에 수십 년간 충돌해 왔어요. '블루 라인'은 유엔이 두 나라 사이에 그은 경계선이에요.",
+      "vocab": [
+        {
+          "en": "act as a buffer",
+          "ko": "완충 역할을 하다"
+        },
+        {
+          "en": "phased withdrawal",
+          "ko": "단계적 철수"
+        },
+        {
+          "en": "mandate",
+          "ko": "(공식) 임무, 권한"
+        },
+        {
+          "en": "despite",
+          "ko": "~에도 불구하고"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "peacekeepers",
+          "ko": "평화유지군"
+        },
+        {
+          "en": "mission",
+          "ko": "임무"
+        },
+        {
+          "en": "force",
+          "ko": "군대, 부대"
+        },
+        {
+          "en": "buffer",
+          "ko": "완충 지대/역할"
+        },
+        {
+          "en": "phased",
+          "ko": "단계적인"
+        },
+        {
+          "en": "withdrawal",
+          "ko": "철수"
+        },
+        {
+          "en": "mandate",
+          "ko": "임무, 권한"
+        },
+        {
+          "en": "pull-out",
+          "ko": "철수"
+        },
+        {
+          "en": "completed",
+          "ko": "완료된"
+        },
+        {
+          "en": "Meanwhile",
+          "ko": "한편"
+        },
+        {
+          "en": "ceasefire agreement",
+          "ko": "휴전 합의"
+        },
+        {
+          "en": "despite",
+          "ko": "~에도 불구하고"
+        }
+      ]
+    }
+  ],
+  "resolution": "S/RES/2847 (2026)"
+}
